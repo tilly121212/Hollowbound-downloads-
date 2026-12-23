@@ -1,12 +1,26 @@
-# Hollowbound for Windows · 0.11.5
+# Hollowbound for Windows · 0.11.6
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
 Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. For a desktop icon, right-click the original EXE and choose **Show more options → Send to → Desktop (create shortcut)**. Keep using this shortcut after updates. This build is unsigned. Windows may warn about the publisher.
 
+## Maps and discoveries
+
+Press **N** to bring up the map while moving. Drag **Opacity** at the bottom right from 10% to 100%. Your choice stays on this device. With a controller, use **View**, point with the right stick and drag with RT. The small map stays bright.
+
+A map piece reveals terrain and red seal locations to everyone. The finder and their party also get gold merchants, blue challenges and wells. A teal check confirms a seal your group cleared. Discoveries stay with you after a split. Live teammate dots only show for current party members. Fallen heroes remain visible to everyone.
+
+A memory plays a quiet phrase and shows a line of lore. A marked destination makes the minimap follow a pulse, then return to your hero. Open the full map to see it in context. Follow both violet clues to open a secret mini-boss door.
+
+## The Tithe Engine
+
+Look for the brass three-reel machine in roughly 15% of ordinary rooms after combat. Walk up to see your odds. Press **E** to spend your one spin on that machine. Every hero gets their own spin.
+
+Three matching symbols give +1 to two different random attributes. A miss takes 1 maximum HP. Both effects last for the rest of this run, including the next floor. Luck improves the 40% base chance with diminishing returns. At 32 Luck the chance is 55%, with an absolute cap of 69%. No gold or items are required.
+
 ## Inventory and lanterns
 
-Drag a packed item outside the character window to drop it. Drag it into **Storage** at an open chest to leave it there. Anyone nearby can pick up ground items with **F** or **J**. Right-click a packed item for actions, including **Sell** at a merchant. Right-click worn gear to unequip. Drops and sales happen immediately. Forgetting a skill still requires a second click.
+Drag a packed item outside the character window to drop it. Drag it into **Storage** at an open chest to leave it there. Anyone nearby can pick up ground items with **E** (controller **A**). The closest action gets the key prompt. **J** opens Nearby to choose an item. Right-click a packed item for actions, including **Sell** at a merchant. Right-click worn gear to unequip. Drops and sales happen immediately. Forgetting a skill still requires a second click.
 
 Merchants display four random lanterns above their other goods. Everyone sees the same four. Each can be sold once, and each hero can buy one per merchant for 12 gold. Select a lantern to buy it. Bonuses last through both floors and cannot stack with a copy you own. Purchases add one light tier up to tier 4. Every third hostile room clear still raises light for free.
 
@@ -42,7 +56,15 @@ On the Windows setup screen point at the hero picker and use A or RT to go forwa
 
 Use a trusted LAN or private VPN. The link contains the host’s network address and an invitation token. Keep it private. The game does not encrypt this traffic. Do not expose these ports to the internet. 127.0.0.1 reaches only your own computer. The live browser site's four-digit rooms are separate.
 
-**Closing the host ends the run.** These sessions have no autosave or host migration. Use the same version on all Windows machines. Browser invites load the host’s own game pack.
+### Returning to a run
+
+The host and solo player have one local autosave, updated roughly every two seconds during play. Starting another expedition replaces it. Closing the host disconnects guests. There is no automatic host migration on Windows.
+
+Choose **Play → Resume** on the original host computer. Solo play continues immediately. A group returns to the lobby with the host’s saved hero selected and reserved. Windows guests reconnect to the host’s address, or use a **new** private invite for a mixed group. Select your saved hero by name, class and level, then choose **Ready** to claim them. The host chooses **Continue run** once everyone present is ready. The clock stays frozen until then. Use the same version on all Windows machines. Browser invites load the host’s own game pack.
+
+### In the dungeon
+
+Your pointing hand matches your class. Aim with the fingertip. The same hand follows the controller pointer. In the Glass Wastes watch for Ash Kites that punish healthy targets and Kiln Guards that hit harder at half health or below.
 
 ## Game menu
 
