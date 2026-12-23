@@ -6,8 +6,12 @@ on:
         description: Existing draft release tag
         required: true
       commit:
-        description: Full staging commit containing only the Windows ZIP
+        description: Full staging commit containing only the Windows package
         required: true
+      parts:
+        description: Number of ordered ZIP chunks (1 for a single ZIP)
+        required: false
+        default: '1'
       digest:
         description: Expected SHA-256
         required: true
@@ -24,6 +28,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ inputs.tag }}
           COMMIT: ${{ inputs.commit }}
+          PARTS: ${{ inputs.parts }}
           DIGEST: ${{ inputs.digest }}
         shell: bash
         run: |
@@ -33,6 +38,16 @@ jobs:
           [[ "$DIGEST" =~ ^[0-9a-f]{64}$ ]]
           file=Hollowbound-Windows-x64.zip
           [[ "$(gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json isDraft -q .isDraft)" == true ]]
-          curl --fail --silent --show-error --retry 3 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$COMMIT/$file" -o "$file"
+          [[ "$PARTS" =~ ^[1-6]$ ]]
+          base="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$COMMIT"
+          if (( PARTS == 1 )); then
+            curl --fail --silent --show-error --retry 3 "$base/$file" -o "$file"
+          else
+            for ((i=0; i<PARTS; i++)); do
+              printf -v chunk '%s.part%02d' "$file" "$i"
+              curl --fail --silent --show-error --retry 3 "$base/$chunk" -o "$chunk"
+              cat "$chunk" >> "$file"
+            done
+          fi
           echo "$DIGEST  $file" | sha256sum -c -
           gh release upload "$TAG" "$file" -R "$GITHUB_REPOSITORY"
