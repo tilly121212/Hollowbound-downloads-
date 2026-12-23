@@ -1,16 +1,37 @@
-# Hollowbound for Windows · 0.11.4
+# Hollowbound for Windows · 0.11.5
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
-Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. This build is unsigned. Windows may warn about the publisher.
+Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. For a desktop icon, right-click the original EXE and choose **Show more options → Send to → Desktop (create shortcut)**. Keep using this shortcut after updates. This build is unsigned. Windows may warn about the publisher.
 
 ## Inventory and lanterns
 
 Drag a packed item outside the character window to drop it. Drag it into **Storage** at an open chest to leave it there. Anyone nearby can pick up ground items with **F** or **J**. Right-click a packed item for actions, including **Sell** at a merchant. Right-click worn gear to unequip. Drops and sales happen immediately. Forgetting a skill still requires a second click.
 
-At a merchant, choose **Lantern** to buy one bonus per hero for 12 gold. Each merchant offers up to three different bonuses you do not already have. A purchase also raises light one tier until tier 4. Every third hostile room clear still raises light for free. Bonuses last through both floors.
+Merchants display four random lanterns above their other goods. Everyone sees the same four. Each can be sold once, and each hero can buy one per merchant for 12 gold. Select a lantern to buy it. Bonuses last through both floors and cannot stack with a copy you own. Purchases add one light tier up to tier 4. Every third hostile room clear still raises light for free.
+
+Scroll or use the arrows for other goods. Select an item to inspect it, then choose **Buy** or double-click its icon to purchase immediately.
 
 If you fall, **Test revive** returns you at full HP. This testing shortcut also appears on the wipe report.
+
+## Controller
+
+Use a standard gamepad. Button names follow the Xbox layout. In a run, press **Menu → Options** and open **Controller** under hotkeys. Select an action, then press a new button twice to swap it with the old assignment. B cancels. Controller defaults, dead zone and pointer speed are independent of keyboard bindings and saved on this device.
+
+| Action | Default |
+| --- | --- |
+| Move • Point | Left stick • Right stick |
+| Interact • Back • Menu | A • B • Menu |
+| Sprint • Sneak | Hold RB • Hold LB |
+| Inventory • Skills | X • Y |
+| Party • Battle record | Click left stick • Click right stick |
+| Map • Supplies 1–4 | View • D-pad up, right, down, left |
+| Select or drag • Item actions | A or RT • LT |
+| Scroll shop | LB / RB |
+
+In panels, use either stick to point. Hold RT to move a hero on the formation board or drag items. Point at Start to begin a fight. A selects in panels even if you remap its field action. B, Menu, both triggers and the sticks' directions are fixed. Use a keyboard to type names or invite addresses.
+
+On the Windows setup screen point at the hero picker and use A or RT to go forward and LT to go back.
 
 ## Starting a run
 
@@ -48,7 +69,9 @@ In the lobby, hold **V** to speak to the entire group. After descent, only nearb
 
 ## Updates
 
-**Options → Updates → Check for updates** requests the latest release from GitHub. Download verifies the ZIP size and SHA-256 against GitHub before offering to show it in Downloads. Close the game, extract to a new folder and retain the previous folder for rollback. No automatic installation.
+Starting with 0.11.5, the Windows build checks GitHub at startup. A newer stable release downloads in the background, then the game checks its size and SHA-256 and installs it alongside the current version. Keep the original folder in a writable location. Always start the same **Hollowbound.exe**. Select **Restart now** on the title screen or just launch normally next time. Updates never force you out of a run.
+
+**Options → Updates** lets you switch off automatic updates, check manually or roll back to the previous build. Rollback disables automatic updates. If an update fails, the current build remains available. To bypass an installed update for troubleshooting, launch the original executable with `--skip-update`. Older players must extract this first self-updating build once.
 
 ## Music credit
 
