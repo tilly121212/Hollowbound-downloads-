@@ -1,0 +1,37 @@
+# Hollowbound for Windows · 0.11.2
+
+[Download Hollowbound for Windows x64](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes and checksums](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
+
+Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. This build is unsigned. Windows may warn about the publisher.
+
+## Starting a run
+
+- **Play → Solo** starts immediately without opening a listener.
+- **Play → Host a Group** creates a lobby for up to four players. Everyone chooses a hero, enters an optional name and clicks **Ready**. The host clicks **Start descent**. Heroes start scattered.
+- Windows-only groups can leave browser guests unchecked and share the host’s private network address. Guests use **Play → Join a Group** and enter that address. Allow UDP 7777 on the trusted network.
+- For a mixed group, check **Allow browser guests on my LAN / VPN** before creating the lobby. Choose the private network address your friends can reach. Click **Copy private invite**. Allow TCP 7777 and 7778 on that network. Browser guests open the complete link in Chrome or Edge, choose a hero, click **Join lobby** and then **Ready**. Windows guests paste the same link into **Join a Group**. All guests in this mode need the link. Allow time to download the game from the host, about 100 MB per browser.
+
+Use a trusted LAN or private VPN. The link contains the host’s network address and an invitation token. Keep it private. The game does not encrypt this traffic. Do not expose these ports to the internet. 127.0.0.1 reaches only your own computer. The live browser site's four-digit rooms are separate.
+
+**Closing the host ends the run.** These sessions have no autosave or host migration. Use the same version on all Windows machines. Browser invites load the host’s own game pack.
+
+## Options
+
+**Display** sets window size, borderless fullscreen, frame limit, vertical sync and the performance overlay. Fullscreen uses the desktop resolution. A frame limit is a ceiling, and V-Sync may further limit it. F11 toggles fullscreen. F3 shows performance, ENet round-trip time when available and voice counters.
+
+**Sound & Voice** sets master and music volume, output device, microphone and incoming voice level. Plug in your headset and click **Refresh devices**. Select Default to follow Windows. Settings are saved locally. The microphone always starts disabled.
+
+Wear headphones. Enable the mic and hold **V** under Sound & Voice to hear yourself locally. Look for the level bar to move. If it stays flat, check Windows microphone permissions for desktop apps and try another input. The game does not record audio. Click out of text fields before testing.
+
+In the lobby, hold **V** to speak to the entire group. After descent, only nearby living players can hear you. Walls muffle voices. **F6** toggles your mic and **F7** mutes incoming voices. Guests on HTTP browser invites can listen only.
+
+## Controls
+
+- **WASD** move, **Shift** sprint, **Ctrl** sneak on Windows or **Space** in a browser, **E** interact, **Enter** confirm formation and start a fight.
+- **H** character, **I** inventory, **K** skills, **J** nearby items, **1–4** quick supplies, **N** map.
+- **G** join a nearby party, **P** party menu, **Tab** combat report. The live meter shows damage, effective healing and damage blocked per second over about three seconds. Look for the sword, cross and shield beside each party member.
+- **Esc** closes a panel or pauses the whole group.
+
+## Updates
+
+The public update feed is live. The note about a pending feed in the original 0.11.2 ZIP is outdated. **Options → Updates → Check for updates** requests the latest release from GitHub. Download verifies the ZIP size and SHA-256 against GitHub before offering to show it in Downloads. Close the game, extract to a new folder and retain the previous folder for rollback. No automatic installation.
