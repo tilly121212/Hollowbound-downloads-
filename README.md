@@ -1,8 +1,16 @@
-# Hollowbound for Windows · 0.11.3
+# Hollowbound for Windows · 0.11.4
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
 Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. This build is unsigned. Windows may warn about the publisher.
+
+## Inventory and lanterns
+
+Drag a packed item outside the character window to drop it. Drag it into **Storage** at an open chest to leave it there. Anyone nearby can pick up ground items with **F** or **J**. Right-click a packed item for actions, including **Sell** at a merchant. Right-click worn gear to unequip. Drops and sales happen immediately. Forgetting a skill still requires a second click.
+
+At a merchant, choose **Lantern** to buy one bonus per hero for 12 gold. Each merchant offers up to three different bonuses you do not already have. A purchase also raises light one tier until tier 4. Every third hostile room clear still raises light for free. Bonuses last through both floors.
+
+If you fall, **Test revive** returns you at full HP. This testing shortcut also appears on the wipe report.
 
 ## Starting a run
 
@@ -41,3 +49,7 @@ In the lobby, hold **V** to speak to the entire group. After descent, only nearb
 ## Updates
 
 **Options → Updates → Check for updates** requests the latest release from GitHub. Download verifies the ZIP size and SHA-256 against GitHub before offering to show it in Downloads. Close the game, extract to a new folder and retain the previous folder for rollback. No automatic installation.
+
+## Music credit
+
+The menu track *Under the Arch* adapts [Teller of the Tales](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400020) by Kevin MacLeod (incompetech.com), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The extended arrangement uses two speeds, EQ, stereo reverb and dungeon ambience.
