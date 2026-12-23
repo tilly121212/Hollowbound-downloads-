@@ -1,20 +1,65 @@
-# Hollowbound for Windows · 0.11.7
+# Hollowbound for Windows · 0.11.8
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
 Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. For a desktop icon, right-click the original EXE and choose **Show more options → Send to → Desktop (create shortcut)**. Keep using this shortcut after updates. This build is unsigned. Windows may warn about the publisher.
 
+## Reading the dungeon
+
+Look for **ROOM POWER** in red at the top of the screen near a hostile door and during formation. Higher numbers mean tougher encounters. Compare doors with the same group. The rating scales with the living party expected to enter, so forcing entry alone can change it. Movement challenges use hazard timing and precision. Door Sight still determines which enemies you can identify.
+
+Press **N** to enlarge the map. Your white dot and gold ring stay bright even at 10% map opacity.
+
+## Saving your run
+
+Choose **Esc → Save & Exit** to save immediately and return to the title. Choose **Play → Resume** to return. Starting another expedition replaces the save. On Windows, **Exit Game** closes the app from the title or Play menu. A private LAN guest sees **Leave run** because only the host can save a LAN session. Internet players each keep a local checkpoint.
+
 ## First time playing?
 
 Choose **Tutorial** directly below **Play**. Follow the gold marker through one practice encounter as a Vanguard. Use the map, try a formation and take your reward. **Exit tutorial** or **Finish** returns to the menu. Practice leaves your existing save untouched and gives no permanent rewards.
 
+## Boss pressure
+
+The Warden and Sun Regent hit harder as dungeon threat rises. Watch the guards on the formation screen. A front guard joins at 18 minutes of danger time and a fast flanker joins at 24 minutes. Taking down the rear support breaks the boss’s ward. The red Room Power number estimates the whole lineup. Formation and skills can change the outcome.
+
+## Waygates
+
+Each dungeon has five numbered violet circles. Clear a waygate room to activate it. Stand on the circle, press **E** and click a linked destination on the right. You and your summons travel together. Other players choose when to follow. Your party shares links and you keep them if you split up. Finding a room on a map piece alone will not unlock travel.
+
+## Exploration and summons
+
+Open **K → Class**. The blue **Exploration** column has two passives for your class. One fits the dedicated field slot. Training both uses one flex slot too. The first is trained at level 1. The second unlocks at level 4. Skill relics use trinket space.
+
+| Hero | First exploration talent | Second exploration talent |
+| --- | --- | --- |
+| Vanguard | Steady Pace saves sprint stamina | Vigil extends lantern light and Door Sight |
+| Hexbinder | Veil Walk softens steps and makes you harder to see when sneaking | Second Sight identifies more enemies |
+| Wayfarer | Long Stride increases walking speed | Trail Sense shows nearby wells and adds Door Sight |
+| Chirurgeon | Light Step quiets movement and helps you catch your breath when wounded | Apothecary improves room recovery and direct well healing |
+| Spiritcaller | Soft Ash shortens pursuit after noise | Seance returns revived heroes with more HP |
+| Ironbound | Deep Breath recovers stamina while stationary | Gate Watch previews doors from farther away |
+| Harrier | Pursuit increases sneak speed | High Ground shows nearby roamers as red dots |
+| Tempest | Still Air quiets sprints | Foresight slows your personal reinforcement timer |
+
+**Ritesong** gives each living allied hero and summon a bonus to its next basic hit. A gold dot marks charged summons. **Warding Rite** shields each of them separately. A blue ring marks shielded summons. The strongest bonus of each kind wins. The same rules apply to Anthony’s cats. **Sacred Bell** heals living heroes only.
+
 ## Treasure and training
 
+Press **I** to sort your pack by **Type** or **Rarity**. Select a packed piece to keep, choose **Combine**, select two highlighted pieces of the same rarity, then press **Combine** to consume those two permanently. You keep the base item and its bonus stat, gaining one rarity and one point on the bonus. Plain gear starts with +1 STR. Exalted is the maximum. Fixed trinkets, skill items and supplies cannot be combined. Equipped pieces are safe.
+
+Hover over a gold **!** for a build warning. A piece can still grant other bonuses. For example, +1 healing adds 1 HP per target to Lancet, Suture, Triage or Transfuse before Intelligence. You must have one of these skills trained or equipped as a skill item. Sacred Bell heals living heroes only. Summons receive no healing.
+
+Using a drink, bandage, personal buff or party buff plays a distinct sound on success. In ordinary room fights the music softens when attacks overlap.
+
 Gold locks in the chest mark your personal rewards. Take what you want before you close the tab or walk away. Leftovers become available to anyone at the chest, as do items you deposit. Unopened rewards stay private. If all six public spaces are full, remaining rewards appear as items are taken.
+
+You can equip a rank-one skill relic alongside the same trained skill or mastery. Active copies have separate cooldowns, and summons keep separate limits, HP and damage. Matching passives add one rank. You can only equip one copy of a particular relic.
 
 **K** opens skills. Each level grants one skill point. Training ranks 1 through 5 costs **1, 1, 2, 2 and 3 SP** respectively for both skills and masteries. Existing ranks stay yours. Forgetting a skill permanently forfeits all invested points.
 
 ## Maps and discoveries
+
+When you discover a location, the corner map doubles in width and height, highlights the discovery and returns to your hero.
 
 Press **N** to bring up the map while moving. Drag **Opacity** at the bottom right from 10% to 100%. Your choice stays on this device. With a controller, use **View**, point with the right stick and drag with RT. The small map stays bright.
 
@@ -99,6 +144,8 @@ Windows internet rooms use a relay and do not carry voice. In a LAN or VPN lobby
 ## Updates
 
 Starting with 0.11.5, the Windows build checks GitHub at startup. A newer stable release downloads in the background, then the game checks its size and SHA-256 and installs it alongside the current version. Keep the original folder in a writable location. Always start the same **Hollowbound.exe**. Select **Restart now** on the title screen or just launch normally next time. Updates never force you out of a run.
+
+The title shows download progress and **Update ready**. Choose **Restart now** or launch normally later. The first launch of the new version shows **Updated to** with its version number. An update finishing mid-run never forces a restart.
 
 **Options → Updates** lets you switch off automatic updates, check manually or roll back to the previous build. Rollback disables automatic updates. If an update fails, the current build remains available. To bypass an installed update for troubleshooting, launch the original executable with `--skip-update`. Older players must extract this first self-updating build once.
 
