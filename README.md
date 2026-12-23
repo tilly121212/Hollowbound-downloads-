@@ -1,6 +1,6 @@
-# Hollowbound for Windows · 0.11.2
+# Hollowbound for Windows · 0.11.3
 
-[Download Hollowbound for Windows x64](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes and checksums](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
+[Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
 Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. This build is unsigned. Windows may warn about the publisher.
 
@@ -15,7 +15,13 @@ Use a trusted LAN or private VPN. The link contains the host’s network address
 
 **Closing the host ends the run.** These sessions have no autosave or host migration. Use the same version on all Windows machines. Browser invites load the host’s own game pack.
 
+## Game menu
+
+Press **Esc** to open the game menu. The first press closes an open character sheet, map, party panel or report. **Back to game** dismisses the menu. The dungeon keeps running while you browse settings. To freeze combat and the dungeon clock, choose **Pause game** or **Pause for everyone**. Anyone can resume the party. Opening Options during a pause keeps it paused until someone chooses Resume.
+
 ## Options
+
+**Options → Hotkeys** works on the title screen and during a run. Choose Actions, Interface, Shortcuts or System. Click a key and press its replacement. If the key is taken, press it a second time to swap. Esc cancels. Restore all defaults resets the whole layout. Changes save on this device. Browser guests have volume and the first three hotkey categories in their game menu.
 
 **Display** sets window size, borderless fullscreen, frame limit, vertical sync and the performance overlay. Fullscreen uses the desktop resolution. A frame limit is a ceiling, and V-Sync may further limit it. F11 toggles fullscreen. F3 shows performance, ENet round-trip time when available and voice counters.
 
@@ -25,13 +31,13 @@ Wear headphones. Enable the mic and hold **V** under Sound & Voice to hear yours
 
 In the lobby, hold **V** to speak to the entire group. After descent, only nearby living players can hear you. Walls muffle voices. **F6** toggles your mic and **F7** mutes incoming voices. Guests on HTTP browser invites can listen only.
 
-## Controls
+## Default controls
 
 - **WASD** move, **Shift** sprint, **Ctrl** sneak on Windows or **Space** in a browser, **E** interact, **Enter** confirm formation and start a fight.
 - **H** character, **I** inventory, **K** skills, **J** nearby items, **1–4** quick supplies, **N** map.
 - **G** join a nearby party, **P** party menu, **Tab** combat report. The live meter shows damage, effective healing and damage blocked per second over about three seconds. Look for the sword, cross and shield beside each party member.
-- **Esc** closes a panel or pauses the whole group.
+- **Esc** closes a panel or opens the game menu.
 
 ## Updates
 
-The public update feed is live. The note about a pending feed in the original 0.11.2 ZIP is outdated. **Options → Updates → Check for updates** requests the latest release from GitHub. Download verifies the ZIP size and SHA-256 against GitHub before offering to show it in Downloads. Close the game, extract to a new folder and retain the previous folder for rollback. No automatic installation.
+**Options → Updates → Check for updates** requests the latest release from GitHub. Download verifies the ZIP size and SHA-256 against GitHub before offering to show it in Downloads. Close the game, extract to a new folder and retain the previous folder for rollback. No automatic installation.
