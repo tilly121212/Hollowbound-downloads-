@@ -33,6 +33,6 @@ jobs:
           [[ "$DIGEST" =~ ^[0-9a-f]{64}$ ]]
           file=Hollowbound-Windows-x64.zip
           [[ "$(gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json isDraft -q .isDraft)" == true ]]
-          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/contents/$file?ref=$COMMIT" > "$file"
+          curl --fail --silent --show-error --retry 3 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$COMMIT/$file" -o "$file"
           echo "$DIGEST  $file" | sha256sum -c -
           gh release upload "$TAG" "$file" -R "$GITHUB_REPOSITORY"
