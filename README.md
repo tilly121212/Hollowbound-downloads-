@@ -1,10 +1,12 @@
-# Hollowbound for Windows · 0.11.10
+# Hollowbound for Windows · 0.11.12
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
 Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. For a desktop icon, right-click the original EXE and choose **Show more options → Send to → Desktop (create shortcut)**. Keep using this shortcut after updates. This build is unsigned. Windows may warn about the publisher.
 
-The 30-second opening plays on launch. Press **Esc**, click, or press **A** on a controller to skip. In **Options → Updates**, scroll down from the newest patch to the first playable build.
+Normal is available now. Hard, Nightmare and Hell are grayed out until the host has beaten Dungeon 5 on the previous difficulty. The current playtest ends at Dungeon 2. Clearing the Glass Wastes does not unlock Hard. Resume keeps the original difficulty.
+
+The 44-second opening plays on launch. Press **Esc**, click, or press **A** on a controller to skip. In **Options → Updates**, scroll down from the newest patch to the first playable build.
 
 ## Vanguard and the Glass Wastes
 
