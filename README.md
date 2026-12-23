@@ -1,8 +1,16 @@
-# Hollowbound for Windows · 0.11.8
+# Hollowbound for Windows · 0.11.9
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
 Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. For a desktop icon, right-click the original EXE and choose **Show more options → Send to → Desktop (create shortcut)**. Keep using this shortcut after updates. This build is unsigned. Windows may warn about the publisher.
+
+## Vanguard and the Glass Wastes
+
+Vanguard starts with an Ash Wolf. Its base health is 25% of your maximum HP, rounded to the nearest point. Each bite deals 6 damage plus 1 per 3 Strength. A fallen wolf returns after 30 seconds of active play. It costs no skill slot. The Legendary Brood Bell raises each summon spell’s limit by one. Only an equipped Bell lets Vanguard keep two wolves. More Bells do not stack.
+
+After the Bell Warden falls, check your results. **Next** previews the Glass Wastes. Press **Enter** there to ready up. All living, connected players must be ready. You can go back to loot and trade, then reopen the results with **Tab**. Multiplayer groups have five minutes to regroup. Solo heroes face stronger enemies right away, up to Scorched at level 30.
+
+See **Options → Updates** for installed patch notes, even offline.
 
 ## Reading the dungeon
 
@@ -45,11 +53,11 @@ Open **K → Class**. The blue **Exploration** column has two passives for your 
 
 ## Treasure and training
 
-Press **I** to sort your pack by **Type** or **Rarity**. Select a packed piece to keep, choose **Combine**, select two highlighted pieces of the same rarity, then press **Combine** to consume those two permanently. You keep the base item and its bonus stat, gaining one rarity and one point on the bonus. Plain gear starts with +1 STR. Exalted is the maximum. Fixed trinkets, skill items and supplies cannot be combined. Equipped pieces are safe.
+Press **I** to sort your pack by **Type** or **Rarity**. Select a packed piece to keep, choose **Combine**, select two more copies of that exact item at the same rarity, then press **Combine** to consume those two permanently. Bonus rolls can differ. You keep the selected copy and its bonus stat, gaining one rarity and one point on the bonus. Plain gear starts with +1 STR. Exalted is the maximum. Fixed trinkets, skill items and supplies cannot be combined. Equipped pieces are safe.
 
 Hover over a gold **!** for a build warning. A piece can still grant other bonuses. For example, +1 healing adds 1 HP per target to Lancet, Suture, Triage or Transfuse before Intelligence. You must have one of these skills trained or equipped as a skill item. Sacred Bell heals living heroes only. Summons receive no healing.
 
-Using a drink, bandage, personal buff or party buff plays a distinct sound on success. In ordinary room fights the music softens when attacks overlap.
+Using a drink, bandage, personal buff or party buff plays a distinct sound on success. Your hero reacts when they deal damage or lose HP. Fully blocked hits and damage dealt by your summons do not trigger these reactions. Repeated hits share a short cooldown. In room fights the music softens under voices and overlapping attacks.
 
 Gold locks in the chest mark your personal rewards. Take what you want before you close the tab or walk away. Leftovers become available to anyone at the chest, as do items you deposit. Unopened rewards stay private. If all six public spaces are full, remaining rewards appear as items are taken.
 
