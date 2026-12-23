@@ -1,14 +1,16 @@
-# Hollowbound for Windows · 0.11.9
+# Hollowbound for Windows · 0.11.10
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
 Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. For a desktop icon, right-click the original EXE and choose **Show more options → Send to → Desktop (create shortcut)**. Keep using this shortcut after updates. This build is unsigned. Windows may warn about the publisher.
 
+The 30-second opening plays on launch. Press **Esc**, click, or press **A** on a controller to skip. In **Options → Updates**, scroll down from the newest patch to the first playable build.
+
 ## Vanguard and the Glass Wastes
 
 Vanguard starts with an Ash Wolf. Its base health is 25% of your maximum HP, rounded to the nearest point. Each bite deals 6 damage plus 1 per 3 Strength. A fallen wolf returns after 30 seconds of active play. It costs no skill slot. The Legendary Brood Bell raises each summon spell’s limit by one. Only an equipped Bell lets Vanguard keep two wolves. More Bells do not stack.
 
-After the Bell Warden falls, check your results. **Next** previews the Glass Wastes. Press **Enter** there to ready up. All living, connected players must be ready. You can go back to loot and trade, then reopen the results with **Tab**. Multiplayer groups have five minutes to regroup. Solo heroes face stronger enemies right away, up to Scorched at level 30.
+After the Bell Warden falls, loot the chest, trade or keep exploring. Click **Descend** at the lower left or press **Enter** when you’re finished. The clock stops and results open after every living, connected player agrees. Choose **Next descent** to see the Glass Wastes entrance and hear its theme. Everyone selects **Ready** there to enter. **Back to results** withdraws readiness. **Return to loot** cancels your departure vote and resumes exploration for everyone. **Tab** alone opens the battle record. Multiplayer groups have five minutes to regroup. Solo heroes face stronger enemies right away, up to Scorched at level 30.
 
 See **Options → Updates** for installed patch notes, even offline.
 
