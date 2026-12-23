@@ -1,8 +1,18 @@
-# Hollowbound for Windows · 0.11.6
+# Hollowbound for Windows · 0.11.7
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
 Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. For a desktop icon, right-click the original EXE and choose **Show more options → Send to → Desktop (create shortcut)**. Keep using this shortcut after updates. This build is unsigned. Windows may warn about the publisher.
+
+## First time playing?
+
+Choose **Tutorial** directly below **Play**. Follow the gold marker through one practice encounter as a Vanguard. Use the map, try a formation and take your reward. **Exit tutorial** or **Finish** returns to the menu. Practice leaves your existing save untouched and gives no permanent rewards.
+
+## Treasure and training
+
+Gold locks in the chest mark your personal rewards. Take what you want before you close the tab or walk away. Leftovers become available to anyone at the chest, as do items you deposit. Unopened rewards stay private. If all six public spaces are full, remaining rewards appear as items are taken.
+
+**K** opens skills. Each level grants one skill point. Training ranks 1 through 5 costs **1, 1, 2, 2 and 3 SP** respectively for both skills and masteries. Existing ranks stay yours. Forgetting a skill permanently forfeits all invested points.
 
 ## Maps and discoveries
 
@@ -20,11 +30,11 @@ Three matching symbols give +1 to two different random attributes. A miss takes 
 
 ## Inventory and lanterns
 
-Drag a packed item outside the character window to drop it. Drag it into **Storage** at an open chest to leave it there. Anyone nearby can pick up ground items with **E** (controller **A**). The closest action gets the key prompt. **J** opens Nearby to choose an item. Right-click a packed item for actions, including **Sell** at a merchant. Right-click worn gear to unequip. Drops and sales happen immediately. Forgetting a skill still requires a second click.
+Drag a packed item outside the character window to drop it. Drag it into an open chest to leave it there. Anyone nearby can pick up ground items with **E** (controller **A**). The closest action gets the key prompt. **J** opens Nearby to choose an item. Right-click a packed item for actions, including **Sell** at a merchant. Right-click worn gear to unequip. Drops and sales happen immediately. Forgetting a skill still requires a second click.
 
 Merchants display four random lanterns above their other goods. Everyone sees the same four. Each can be sold once, and each hero can buy one per merchant for 12 gold. Select a lantern to buy it. Bonuses last through both floors and cannot stack with a copy you own. Purchases add one light tier up to tier 4. Every third hostile room clear still raises light for free.
 
-Scroll or use the arrows for other goods. Select an item to inspect it, then choose **Buy** or double-click its icon to purchase immediately.
+Each merchant has one page of 18 goods. Every point of Luck gives a 1% chance to improve eligible gear by one tier, capped at 30%. A teal plus marks the upgrade. Checking again never rerolls a shelf. The first buyer claims the item for the listed price. Select an item to inspect it, then choose **Buy** or double-click its icon to purchase immediately.
 
 If you fall, **Test revive** returns you at full HP. This testing shortcut also appears on the wipe report.
 
@@ -41,26 +51,23 @@ Use a standard gamepad. Button names follow the Xbox layout. In a run, press **M
 | Party • Battle record | Click left stick • Click right stick |
 | Map • Supplies 1–4 | View • D-pad up, right, down, left |
 | Select or drag • Item actions | A or RT • LT |
-| Scroll shop | LB / RB |
 
 In panels, use either stick to point. Hold RT to move a hero on the formation board or drag items. Point at Start to begin a fight. A selects in panels even if you remap its field action. B, Menu, both triggers and the sticks' directions are fixed. Use a keyboard to type names or invite addresses.
 
-On the Windows setup screen point at the hero picker and use A or RT to go forward and LT to go back.
+Point at a portrait with the stick and press **A** to select your hero.
 
 ## Starting a run
 
-- **Play → Solo** starts immediately without opening a listener.
-- **Play → Host a Group** creates a lobby for up to four players. Everyone chooses a hero, enters an optional name and clicks **Ready**. The host clicks **Start descent**. Heroes start scattered.
-- Windows-only groups can leave browser guests unchecked and share the host’s private network address. Guests use **Play → Join a Group** and enter that address. Allow UDP 7777 on the trusted network.
-- For a mixed group, check **Allow browser guests on my LAN / VPN** before creating the lobby. Choose the private network address your friends can reach. Click **Copy private invite**. Allow TCP 7777 and 7778 on that network. Browser guests open the complete link in Chrome or Edge, choose a hero, click **Join lobby** and then **Ready**. Windows guests paste the same link into **Join a Group**. All guests in this mode need the link. Allow time to download the game from the host, about 100 MB per browser.
-
-Use a trusted LAN or private VPN. The link contains the host’s network address and an invitation token. Keep it private. The game does not encrypt this traffic. Do not expose these ports to the internet. 127.0.0.1 reaches only your own computer. The live browser site's four-digit rooms are separate.
+- **Play → Solo** opens the illustrated hero lobby offline. Select a portrait, enter an optional name and choose **Ready**. On The Descent, choose **Start descent**.
+- **Play → Host a Group → Create lobby** opens an internet room by default. Share the four digits at the top privately with up to three Windows or [browser](https://hollowbound-sunken-crypt.fabledpelican16.chatgpt.site/play) players. On Windows use **Play → Join a Group** and enter the code, including any leading zero.
+- All players, including the host, can choose **Unready** at the gate to change hero. The host starts after everyone present is ready. Heroes start scattered.
+- For a direct private game, check **Host on a private LAN / VPN instead**. Windows guests enter your private network address for UDP 7777. To allow browser guests on your private network, check the additional browser option before hosting. Under **Group & voice**, select your network address and copy the private invitation. All guests in this mode use the full link. Allow TCP 7777 and 7778 on that trusted network only. Traffic on this private network connection is unencrypted. Never expose these ports to the internet.
 
 ### Returning to a run
 
-The host and solo player have one local autosave, updated roughly every two seconds during play. Starting another expedition replaces it. Closing the host disconnects guests. There is no automatic host migration on Windows.
+The game keeps one local autosave. Internet players each save a copy every two seconds. A connected guest with an up-to-date checkpoint can take over automatically if the host disconnects. Allow several seconds. **Play → Resume** reconnects you to a live room or reopens your saved group. Share the code and let friends reclaim heroes by name, class and level. Saved heroes keep their builds. The host selects **Continue run** when everyone present is ready.
 
-Choose **Play → Resume** on the original host computer. Solo play continues immediately. A group returns to the lobby with the host’s saved hero selected and reserved. Windows guests reconnect to the host’s address, or use a **new** private invite for a mixed group. Select your saved hero by name, class and level, then choose **Ready** to claim them. The host chooses **Continue run** once everyone present is ready. The clock stays frozen until then. Use the same version on all Windows machines. Browser invites load the host’s own game pack.
+Solo Resume continues directly. LAN and private invites save on the original host only. If that host leaves, guests disconnect and need the reopened host address or a fresh invitation. Keep the same version on every device.
 
 ### In the dungeon
 
@@ -80,7 +87,7 @@ Press **Esc** to open the game menu. The first press closes an open character sh
 
 Wear headphones. Enable the mic and hold **V** under Sound & Voice to hear yourself locally. Look for the level bar to move. If it stays flat, check Windows microphone permissions for desktop apps and try another input. The game does not record audio. Click out of text fields before testing.
 
-In the lobby, hold **V** to speak to the entire group. After descent, only nearby living players can hear you. Walls muffle voices. **F6** toggles your mic and **F7** mutes incoming voices. Guests on HTTP browser invites can listen only.
+Windows internet rooms use a relay and do not carry voice. In a LAN or VPN lobby, hold **V** to speak to the entire group. After descent, only nearby living players can hear you. Walls muffle voices. **F6** toggles your mic and **F7** mutes incoming voices. Guests on HTTP browser invites can listen only.
 
 ## Default controls
 
