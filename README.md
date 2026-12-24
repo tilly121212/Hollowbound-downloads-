@@ -1,4 +1,8 @@
-# Hollowbound for Windows · 0.11.18
+# Hollowbound for Windows · 0.11.19
+
+## 0.11.19 · Smoother dungeon entry
+
+Resume your existing Combat Test run after updating. If movement still hitches during the opening minutes, choose Download log while the run is open. Note whether you were playing solo, hosting or joining.
 
 ## 0.11.18 · Frost and hordes
 
