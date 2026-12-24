@@ -1,8 +1,10 @@
-# Hollowbound for Windows · 0.11.14
+# Hollowbound for Windows · 0.11.15
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
 Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. For a desktop icon, right-click the original EXE and choose **Show more options → Send to → Desktop (create shortcut)**. Keep using this shortcut after updates. This build is unsigned. Windows may warn about the publisher.
+
+A new build triggers a ten-second notice in play. Press **Esc** to read it again. Save and exit when ready, then reload the browser or restart the Windows app. Windows players using manual updates can open **Options → Updates**.
 
 **Create Player ID** on the title screen to sync your current solo or internet expedition and difficulty unlocks. Choose 3–24 letters, numbers, underscores or hyphens and a unique four-digit PIN. It is separate from your room code. Do not reuse a financial PIN. There is no PIN reset in this playtest. After four failed attempts wait 15 minutes.
 
@@ -44,18 +46,18 @@ Each dungeon has five numbered violet circles. Clear a waygate room to activate 
 
 ## Exploration and summons
 
-Open **K → Class**. The blue **Exploration** column has two passives for your class. One fits the dedicated field slot. Training both uses one flex slot too. The first is trained at level 1. The second unlocks at level 4. Skill relics use trinket space.
+Open **K → Class**. The blue **Exploration** column has two passives for your class. One fits the dedicated field slot. Training both uses one flex slot too. The first is trained at level 1. The second unlocks at level 4. The blue section of the HUD groups both passives with any exploration relics. A gold diamond means the skill comes from a trinket.
 
 | Hero | First exploration talent | Second exploration talent |
 | --- | --- | --- |
-| Vanguard | Steady Pace saves sprint stamina | Vigil extends lantern light and Door Sight |
-| Hexbinder | Veil Walk softens steps and makes you harder to see when sneaking | Second Sight identifies more enemies |
-| Wayfarer | Long Stride increases walking speed | Trail Sense shows nearby wells and adds Door Sight |
-| Chirurgeon | Light Step quiets movement and helps you catch your breath when wounded | Apothecary improves room recovery and direct well healing |
-| Spiritcaller | Soft Ash shortens pursuit after noise | Seance returns revived heroes with more HP |
-| Ironbound | Deep Breath recovers stamina while stationary | Gate Watch previews doors from farther away |
-| Harrier | Pursuit increases sneak speed | High Ground shows nearby roamers as red dots |
-| Tempest | Still Air quiets sprints | Foresight slows your personal reinforcement timer |
+| Vanguard | Steady Pace saves sprint stamina | Vigil extends light and Door Sight and outlines nearby pits in gold |
+| Hexbinder | Veil Walk softens steps and makes you harder to see when sneaking | Second Sight reveals additional back-row enemies at doors and during setup |
+| Wayfarer | Long Stride increases walking speed | Trail Sense locates wells and shows their remaining charges on the enlarged map |
+| Chirurgeon | Light Step quiets movement and helps you catch your breath when wounded | Apothecary marks food with a green cross and improves room and well healing |
+| Spiritcaller | Soft Ash shortens pursuit after noise | Seance marks undead coffins with a skull and increases revive HP |
+| Ironbound | Deep Breath recovers stamina while stationary | Gate Watch warns of explosive containers and previews doors from farther away |
+| Harrier | Pursuit increases sneak speed | High Ground tracks roamers and rings your pursuers in gold |
+| Tempest | Still Air quiets sprints | Foresight warns of ambushes farther away and slows your reinforcement timer |
 
 **Ritesong** gives each living allied hero and summon a bonus to its next basic hit. A gold dot marks charged summons. **Warding Rite** shields each of them separately. A blue ring marks shielded summons. The strongest bonus of each kind wins. The same rules apply to Anthony’s cats. **Sacred Bell** heals living heroes only.
 
