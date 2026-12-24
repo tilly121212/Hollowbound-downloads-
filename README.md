@@ -1,8 +1,12 @@
-# Hollowbound for Windows · 0.11.12
+# Hollowbound for Windows · 0.11.13
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
 Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. For a desktop icon, right-click the original EXE and choose **Show more options → Send to → Desktop (create shortcut)**. Keep using this shortcut after updates. This build is unsigned. Windows may warn about the publisher.
+
+**Create Player ID** on the title screen to sync your current solo or internet expedition and difficulty unlocks. Choose 3–24 letters, numbers, underscores or hyphens and a unique four-digit PIN. It is separate from your room code. Do not reuse a financial PIN. There is no PIN reset in this playtest. After four failed attempts wait 15 minutes.
+
+Use **Save & Exit**, wait for **Synced**, then **Sign In** on the other device. If both devices have progress, choose the run to keep. Earned tiers are combined. Party names, saved builds and your reconnect key travel with the expedition. A private LAN run stays on its original host. Never share a Player ID and PIN. Signing out leaves the local save on that device. Offline play still works. Windows keeps a checked local backup and warns if saving fails.
 
 Normal is available now. Hard, Nightmare and Hell are grayed out until the host has beaten Dungeon 5 on the previous difficulty. The current playtest ends at Dungeon 2. Clearing the Glass Wastes does not unlock Hard. Resume keeps the original difficulty.
 
