@@ -1,4 +1,20 @@
-# Hollowbound for Windows · 0.11.16
+# Hollowbound for Windows · 0.11.18
+
+## 0.11.18 · Frost and hordes
+
+Combat Test now fields up to 26 initial enemies per room and 112 hallway enemies. Hallway enemies have 45% more HP. Room enemies get 48% more HP, elites 60%, and bosses and keepers 65%. More rooms field broodcallers. Pale blue volleys slow a hero by 28% for 1.2 seconds on an unblocked hit. Announced hallway waves reserve capacity in both modes and re-warn for any blocked arrivals.
+
+## 0.11.17 · Ferry tokens, hero masteries and Combat Test hordes
+
+New floors have five map pieces. Existing eight-piece floors retain their locations and discovery masks.
+
+Each hero now has a class-specific mastery tree. Existing trained slots keep their ranks. Found skill items still cast their original spell.
+
+Pale Ferry Tokens (Epic) revive one fallen hero nearby at half health without a new scar. Carry a Last Ferry Token (Legendary) through a room victory to bring back all fallen party members at half health. Boss victories use the free revive first.
+
+Level-ups put a rising gold crown over the hero and show the new level and unlocks. Difficulty increases unfurl a separate pennant beside the threat clock. Each has its own recorded cue.
+
+Windows hosts and guests can choose **Download log** in the lobby, Escape menu or main menu. Each click saves a JSON report in the current Windows user’s Downloads folder. After leaving a run, the last report is available from the main menu, including after a normal restart. For a multiplayer issue, send the host and affected guest reports from the same run.
 
 ## Play → Main or Combat Test
 
@@ -6,7 +22,7 @@ Choose **Play → ‹ Main ›** to switch to **Combat Test**, then choose Solo 
 
 The red **ROOM POWER** at the door should match the setup screen for the same entrants. Inspect enemies, place the party and prepare supplies as usual. After Start, use WASD or the left stick to move and sprint to escape. Your weapon automatically attacks the nearest enemy in reach. The fine circle marks reach. Spells and gear still trigger on their own timers.
 
-Sidestep rush lanes, leave orange blasts and slip between purple shots. Teal marks openings through the Bell Warden’s Grave Tide and the Sun Regent’s Sand Sweep. You can stand inside the small teal center of Sunburst. Keep watching for overlapping attacks. In the halls, patrols and warned ambushes average 80% more enemies where there is room. Main keeps its usual rules.
+Sidestep rush lanes, leave orange blasts and slip between purple shots. Teal marks openings through the Bell Warden’s Grave Tide and the Sun Regent’s Sand Sweep. You can stand inside the small teal center of Sunburst. Keep watching for overlapping attacks. In the halls, patrols and warned ambushes can field triple the Main group where there is room. Main keeps its usual rules.
 
 Watch the ground for snares guarding the back line. Flank the traps, dodge stunning hits and take out swarm summoners early.
 
