@@ -1,4 +1,10 @@
-# Hollowbound for Windows · 0.11.19
+# Hollowbound for Windows · 0.11.20
+
+## 0.11.20 · Combat Test close quarters
+
+New hall and room enemies have about 18% more HP. Active room battles frame the party up to 12% closer. With a melee weapon, every third basic hits for 160% and heals for 14% of damage dealt on Vanguard or 8% on other heroes, halved in hallway combat. Direct attacks lose 22% of their post-armor damage, or 34% on Ironbound. Within 72 units the attacker takes 35% of that block back, or 85% on Ironbound, capped at 65% of basic attack damage. Area hazards still need to be dodged.
+
+Once the opening period ends, selected ranged or elite blasts and Glasswright furnace casts can aim ahead of moving heroes. Amber chevrons mark the fixed impact point. A hero can reverse or sidestep after the warning starts.
 
 ## 0.11.19 · Smoother dungeon entry
 
