@@ -1,4 +1,12 @@
-# Hollowbound for Windows · 0.11.21
+# Hollowbound for Windows · 0.11.22
+
+## 0.11.22 · The second knell
+
+Combat Test hallway kills give 60% less base XP on both floors. Crypt clears give 18% less XP. From hero level 15, Crypt kills and clears pay 5 percentage points less per level, down to 30% at level 28. Existing heroes keep every level and point.
+
+The Bell Warden strikes the center and then the surrounding ring. The Sun Regent rotates three danger lanes for a second strike. Vault keepers gain one of these patterns. Floor bosses have 30% more HP and hit 24% harder. Keepers have 22% more HP and hit 20% harder. Ruined walls and combat fissures block movement and interrupt charges.
+
+Your newest personal map pin plots a walking route in Combat Test. Follow the turns or use a discovered, cleared waygate when it shortens the route. An uncleared room can be approached at its entrance.
 
 ## 0.11.21 · Holding the line
 
@@ -40,7 +48,7 @@ Windows hosts and guests can choose **Download log** in the lobby, Escape menu o
 
 Choose **Play → ‹ Main ›** to switch to **Combat Test**, then choose Solo or host a group. Click the selector again to return to Main. Everyone in a test room needs this build. The host chooses the rules. A run keeps those rules on Resume and host migration. Your test save stays on this device, separate from the regular save and Player ID. Start Main only if you intend to play or replace your normal save.
 
-The red **ROOM POWER** at the door should match the setup screen for the same entrants. Inspect enemies, place the party and prepare supplies as usual. After Start, use WASD or the left stick to move and sprint to escape. Your weapon automatically attacks the nearest enemy in reach. The fine circle marks reach. Spells and gear still trigger on their own timers.
+The red **ROOM POWER** at the door should match the setup screen for the same entrants. Inspect enemies, place the party and prepare supplies as usual. After Start, use WASD or the left stick to move and dodge. Your weapon automatically attacks the nearest enemy in reach. The fine circle marks reach. Spells and gear still trigger on their own timers.
 
 Sidestep rush lanes, leave orange blasts and slip between purple shots. Teal marks openings through the Bell Warden’s Grave Tide and the Sun Regent’s Sand Sweep. You can stand inside the small teal center of Sunburst. Keep watching for overlapping attacks. In the halls, patrols and warned ambushes can field triple the Main group where there is room. Main keeps its usual rules.
 
