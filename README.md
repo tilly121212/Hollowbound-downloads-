@@ -1,4 +1,14 @@
-# Hollowbound for Windows · 0.11.20
+# Hollowbound for Windows · 0.11.21
+
+## 0.11.21 · Holding the line
+
+Combat Test room fights use walking speed. Sprint remains available in halls and challenge rooms.
+
+Vanguard in Combat Test steals up to 6% of melee basic damage as HP falls (3% at half HP). Every third hit adds 14% lifesteal. Halve these rates in halls. Ironbound instead gains a shield with each melee basic (2% of max HP). Every third hit refills it to 7%, capped at 45 HP. Stronger shields are preserved. Ironbound blocks 38% of direct damage after armor, or 68% on every third block, and reflects at close range.
+
+On Windows, the in-run update notice starts a verified background install when automatic updates are enabled. The game keeps running. Once installed, launch from the usual shortcut to play the new build. A normal exit during the transfer waits for it. Close again to quit immediately. Manual updates and rollback remain available in Options.
+
+The renderer caches nearby dungeon masonry as the camera moves. Windows playtest logs now report the time to rebuild the scenery alongside frame, simulation and save timings.
 
 ## 0.11.20 · Combat Test close quarters
 
