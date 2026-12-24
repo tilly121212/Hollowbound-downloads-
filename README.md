@@ -1,4 +1,4 @@
-# Hollowbound for Windows · 0.11.13
+# Hollowbound for Windows · 0.11.14
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
