@@ -2,6 +2,8 @@
 
 ## 0.11.22 · The second knell
 
+Combat Test uses Strength for basic weapon damage across all weapon types. Intelligence gives +1% direct skill damage and healing and 0.5% shorter skill cooldowns per point, up to 25 points.
+
 Combat Test hallway kills give 60% less base XP on both floors. Crypt clears give 18% less XP. From hero level 15, Crypt kills and clears pay 5 percentage points less per level, down to 30% at level 28. Existing heroes keep every level and point.
 
 The Bell Warden strikes the center and then the surrounding ring. The Sun Regent rotates three danger lanes for a second strike. Vault keepers gain one of these patterns. Floor bosses have 30% more HP and hit 24% harder. Keepers have 22% more HP and hit 20% harder. Ruined walls and combat fissures block movement and interrupt charges.
