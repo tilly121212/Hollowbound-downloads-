@@ -1,6 +1,214 @@
-# Hollowbound for Windows · 0.11.22
+# Hollowbound for Windows · 0.11.51
+
+[Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
+
+Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. For a desktop icon, right-click the original EXE and choose **Show more options → Send to → Desktop (create shortcut)**. Keep using this shortcut after updates. This build is unsigned. Windows may warn about the publisher.
+
+A new build triggers a ten-second notice in play. Press **Esc** to read it again. Save and exit when ready, then reload the browser or restart the Windows app. Windows players using manual updates can open **Options → Updates**.
+
+## 0.11.51 · The Five Rites
+
+Combat Test • Every boss has a new arena attack. Follow the sequence below the map. Stand in teal or roll through the impact. Ordinary attacks pause during the sequence. Watch for shots already in flight.
+
+The Bell Warden changes rings. The Regent crosses sunbeams. The Matron marks your feet, then poisons the flowers. Iron Maw changes safe lanes. The King recalls the earlier attacks and ends on crowns. Vault guardians use shorter pairs.
+
+Boss waves grow as the fight goes on and the leader loses health. With four heroes, expect 18–24, 22–30, 28–38, 36–48 and 45–60 reinforcements per call. Solo waves start at 15 and reach 48 in the last dungeon. Vault guardians call 15–36. From the Briar Cathedral onward, bosses and guardians call only elites.
+
+Clear reinforcements before the last strike to expose the boss for 2.45 seconds of +35% damage. Leave at most 1 reserve for solo or duo, 2 for three, 3 for four. At most 96 reserves remain active. The oldest retire without loot or XP.
+
+Rare and better Sun Dials enhance different skills for each ranged hero. A full Pyre Court set blasts up to 14 nearby enemies on a basic kill or every third shot. Gale Hunt hits 12 extra targets. A Legendary or better Scout’s Lens aims every third basic at a boss in reach. Full Oathbreaker does it every second shot.
+
+Room guards and leaders now scale separately by floor and party size. Challenge doors show the actual reward tiers. Mythic rolls begin on the fifth floor in Combat Test.
+
+Listen for each court’s arrival and the sound of a broken guard. Idle ranks fade during boss sequences to keep safe zones visible. Large combat snapshots now compress for direct play. Update everyone before rejoining.
+
+## 0.11.50 · The Hollow Throne
+
+Combat Test • Descend through the Briar Cathedral, Black Foundry and Hollow Throne. New floors have about 25% fewer rooms each. After the Crypt, everyone arrives at one camp and parties stay together.
+
+The Briar Matron, Iron Maw and Hollow King await. Complete Normal to unlock Hard. Higher difficulties end with the last winning expedition from the previous difficulty.
+
+Starting elites on floors III, IV and V call for help every 10, 9 and 8 seconds. Kill those elites to cut off waves. Bosses and vault guardians summon only elites there. Their living reinforcements weaken healing and lifesteal until you kill them or their leader.
+
+Collect two different pieces for a set bonus. Wear all three at Epic or higher for the full power. Pyre Court detonates basic kills. Gale Hunt forks shots. Oathbreaker specializes in bosses and elites. Bone Choir empowers pets and healing.
+
+Weapon rarity boosts spells and summons. Aim for level 75 by the last boss. New Mythic and higher items come from the final floor. Passive gear lifesteal now shares a recovery limit.
+
+New voices, attack sounds, wave warnings, floor ambience and guardian death effects. Your current map stays intact when you resume. Update everyone before rejoining.
+
+## 0.11.49 · The endless watch
+
+Combat Test • Both bosses and all twelve mini-bosses call 4, 5, 6 or 7 reinforcements per wave for one to four heroes. Check the wave count and marked circles before they arrive.
+
+Boss waves arrive every 7 seconds and mini-boss waves every 9. At 45% health the intervals shorten to 5.5 and 6.5 seconds. Killing the leader stops the calls.
+
+Each soldier has less health. Up to three waves can fight at once. If the room fills up, the oldest reserves withdraw as fresh ones arrive.
+
+Attacks and curses that used to affect the whole room now reach at most three enemies per cast, including gear and masteries. Group enemies inside traps, fields and other area attacks to hit more.
+
+## 0.11.48 · Call to arms
+
+Combat Test • Floor bosses and vault guardians keep calling reinforcements until slain. Watch the marked circles. Killing the leader cancels any pending call.
+
+Enemy bolts, volleys and sunbursts fly 50% faster in Combat Test. They keep their warning times and reach.
+
+The GPS route has a brighter center and dark outline. It stays visible even at minimum map opacity.
+
+Merchant and gear screens reuse the 3D portrait until you turn or change equipment. The shop draws matching materials together. Download log now separates menu, rendering and save work during a stutter.
+
+## 0.11.47 · Ash and evasion
+
+Combat Test • Two rolls by default. Windwalkers give a third, Softstep Boots recharge faster, Iron Treads slam nearby foes in combat rooms and Bog Striders call up to two bats on combat rolls.
+
+Cold Elixir restores one roll, Bitterroot refills all rolls and Ember Draught restores 30 HP in Combat Test. Existing supplies convert automatically. Tailwind lanterns cut roll recharge by 7% per stack, up to 35%.
+
+Ordinary Crypt patrols gain a flanker at average entry level 6 and a second at 10. Ordinary hits and hallway strikes deal 12% more before defenses. Frost hexers and spindles can briefly slow you.
+
+Cinder Rain leads your movement on later waves. Watch the marked landings and change direction before impact. In The False Choir, follow two flashes in order, then three.
+
+Rarity outlines now frame item slots. Side entrances sit closer to the wall and the revival pedestal has a new stone and brass model. Equipped trinkets appear on the hero belt. Reduced the cost of sight checks.
+
+## 0.11.46 · Steady passage
+
+Combat Test • Map pins reuse routes while you move. Distant pins may briefly show Finding route while the path is calculated. Fights keep the arena floor cached as you move.
+
+Hallway runs have a longer stride, steadier hands and footstep sounds timed to each hero’s feet.
+
+Hollow Tide tightens after the sixth and twelfth pulses. Watch the middle ring shift inward or outward.
+
+Downloaded logs now record route timing, floor redraws and memory counters to help track longer sessions.
+
+## 0.11.45 · Read the room
+
+Combat Test • Regular fights move more slowly. Watch for gaps in rings, sweeping lanes, sunbursts and the teal eye of Last Vigil. Keep moving in a circle and hunters can lead their shots.
+
+Six ranged heroes get distinct level 15 field skills. Try Mercy Totem for healing pulses or Briar Snare to hold back pursuers. Exploration favors new ways to recover, scavenge and roll.
+
+Damage and healing numbers start on. Switch either off in Options. Each hero can spin each fortune machine once. A loss costs 2 maximum HP.
+
+Sharper heroes, smoother hallway corrections and fewer redundant rendering passes. Painted enemies stay.
+
+Listen for new weapon, monster, spell, footstep, roll, waygate and challenge cues. Existing voices and music stay.
+
+## 0.11.44 · Sure footing
+
+Combat Test chests can make room for a backpack or equip a larger one when the old bag is full. Double-click or drag to your hero to swap. If your old pack cannot fit, it stays in the chest. Unclaimed gear becomes shared when you close it.
+
+Map pins now guide you to the next door that needs clearing. Shop, seal, challenge and waygate icons target their actual rooms. Trail arrows stay anchored to the floor.
+
+Refined hero faces, collars, shoulder armor and metal highlights. Ranged heroes hold their weapons between shots and enemies keep their facing through attacks.
+
+## 0.11.43 · Steady aim
+
+Fixed a Combat Test animation bug that stretched heroes, clothing and weapons during extended fights.
+
+Heroes keep their footing between shots and turn more smoothly when switching targets. Movement speed, attack timing and saves are unchanged.
+
+## 0.11.42 · Starfall and Silk
+
+Combat Test opens with six ranged heroes. Vanguard and Ironbound are on hold. New weapons are bows and magical foci. Existing heroes keep equipped gear, but melee weapons cannot be re-equipped.
+
+Start a new Combat Test run for shorter routes and larger arenas. Roll across marked meteor trails and hunt the larger spider before it splits. You have three rolls, or four with Windwalkers.
+
+Both bosses call reinforcements and cast Starfall below 68% health. Vault keepers alternate meteors and other attacks below 45%.
+
+Rally Stone works during hallway fights. Direct play uses the relay for extra movement updates when acknowledgements stall. Update everyone before playing together.
+
+## 0.11.41 · Hold the line
+
+Combat Test starts with three rolls, four with Windwalkers. Solo and party battle positions are remembered separately when you start a fight.
+
+Ironbound gains smaller shields on a cooldown. Train Brace for stronger blocks. Vanguard gains third-hit crits and lifesteal. Rank 5 Ash Wolves echo skill damage.
+
+Heals and summons work between battles. Discovered waygates are shared even outside your party. Heroes carry their weapons more smoothly while moving in rooms.
+
+Windows adds proximity voice on direct connections. Download log includes combat timing and voice diagnostics. Update everyone before resuming.
+
+## 0.11.40 · Direct play
+
+Windows tries Direct play with trusted friends in four-digit rooms. Peers and Cloudflare STUN can see your IP. Uncheck Direct to use the relay only. Failed direct connections fall back automatically.
+
+Combat Test keeps one room camera through setup, fighting and looting. Heroes stay 3D. Enemies use painted art. Guest movement corrections are smoother.
+
+Your cooldowns keep ticking between fights. Summoners can fill their ranks while exploring. Use the hotbar in rooms to drink potions and apply supplies.
+
+Hallway reinforcements ramp up more gradually. Chest rewards have slightly better odds of higher quality and usable weapons. Update both players before resuming.
+
+## 0.11.39 · Room to breathe
+
+Combat Test • Smaller hallway packs, slower attacks and fewer reinforcements while you find your friends.
+
+Crypt enemies give you time between attacks. Starter heroes and duos get extra breathing room, even after five minutes. Gates lose the swarm escort.
+
+Random interior walls and pits are off. Challenge obstacles and temporary boss attacks remain.
+
+Smoother guest movement during rolls and patrol fights. Update everyone before resuming your Combat Test save.
+
+## 0.11.38 · Break the line
+
+Combat Test • Heavy guards block rolls from the gold-marked side. Stun them, flank them or break through to reach the healer, sniper or caller.
+
+Watch for intercepts and slowing nets when you retreat. Change direction after the warning or time a sideways roll.
+
+Melee swings can hit nearby enemies. Upgrading supported area abilities increases their radius. Hero armor fits better in motion and the stamina bar is hidden.
+
+Choose Play → Combat Test on every device. Main keeps automatic battles. Update the whole party before resuming a run.
+
+## 0.11.37 · The watch awakens
+
+Combat Test now uses 3D heroes in the dungeon, formation screen and equipment preview. Try different weapons, running styles, rolls and linked melee swings.
+
+Hallway patrols on both floors have new movement, attacks and falls. Sprinting is slower and heroes can slide around enemies or roll past them.
+
+Ordinary Crypt rooms feature three smaller patrol formations. Watch for traps, interrupt attackers and get behind the guards to reach the Mender.
+
+Main keeps its painted characters and automatic battles. Choose the same mode as your save and update the whole party before resuming.
+
+## 0.11.36 · Through broken glass
+
+Keep the same mode as your save. Everyone joining a four-digit room should update before the host resumes.
+
+In Combat Test, roll with your weapon and pack equipped. Look for the second pulse under the keeper’s name in a secret room. A fallen boss can leave guards alive. Keep moving until the room clears.
+
+If your party sees a hitch, choose **Escape → Download log** on the affected machine and the host. Include the floor, hero, game mode and what you saw just before it happened. The game does not upload these logs for you.
+
+Previous playtest notes follow.
+
+## 0.11.25 · The last toll
+
+Update everyone before joining a four-digit room. Resume in the same mode. No need to start over.
+
+**In the halls** · Wear a chest piece and boots. Run around a corner and double back, then try a roll in Combat Test. At a crowded door, watch the names separate and the prompt change when everyone arrives.
+
+**Inside** · Approach the brass waygate or the Tithe Engine. The key beside an action follows your bindings. Watch for glints over unsearched finds. The new furniture leaves the same paths open.
+
+**At the last blow** · Watch the guardian break apart. Keep dodging if guards survive. Listen for the phase call over attacks and check that a wall warning still cuts through. Spiritcaller’s discovery stories still appear as subtitles only.
+
+Use **Escape → Download log** on the affected player’s device and the host’s device if a turn, roll, cue or camera handoff skips.
+
+## 0.11.24 · In stride
+
+**Read a fight.** Look for cracks and sparks before a hallway ambush. At a door, check the visible enemy roles and the count hidden by your Door Sight. In a trial, follow the floor markings. In a boss fight, listen for the phase change. Keep moving after the guardian falls if any guards remain.
+
+**Train your wolf.** Play Vanguard and open **K → Class → Ash Wolf** below the combat skills. The card shows your wolf’s bite and health now and at the next rank. Spend skill points to reach rank 5. Training works with a full bar and applies to both wolves if you wear the Legendary Brood Bell. A fallen wolf still takes 30 seconds to return.
+
+**Try on gear.** Open **I**, drag an eligible piece over your hero and look at the preview before releasing. Click your hero to turn. Check the same weapon and armour during formation and in the Tab report.
+
+**Listen at a door.** Pass a challenge gate during a hallway fight. Once you’re safe, listen for the line and watch for the subtitle. Spiritcaller discoveries have captions only. Stay in sight of a new teammate to hear a greeting. The game uses recorded lines, so you can leave your microphone off.
+
+Resume a saved run and try a fast turn, then roll in Combat Test. If the screen still skips while running, use **Escape → Download log**. Note the frame cap and screen refresh rate. In multiplayer, collect logs from the host and the affected guest.
+
+## 0.11.23 · Rising stone
+
+Choose Combat Test. Walk and roll through the starting halls and watch the same slab cross the screen. Check the two bands of raised stone in a boss fight. Amber warns of the rise, and teal marks the opening. Move through the center or past the ends. A teal gap is still exposed to incoming shots. The walls drop after 3.75 seconds. On a pillar trial use the bridges. Listen for a hero comment near a challenge, secret or boss entrance.
+
+Reopen a saved run after updating. If the first minute still stutters, choose Download log in the Escape menu. The log separates frame, autosave submission and disk time.
 
 ## 0.11.22 · The second knell
+
+Combat Test opens by default. Hallways auto-run. Use Shift or the bound sprint control while moving to roll. Windwalkers give a second charge, Softstep reduces recovery, and Iron Treads strike nearby enemies on landing.
+
+Combat Test has an angled camera, closer fights, new Crypt and desert stonework, and Blender-rendered heroes, equipment, enemies and room architecture. Weapon strikes, hero exertions and injuries, monster growls and both dungeon boss defeats have new sound effects.
 
 Combat Test uses Strength for basic weapon damage across all weapon types. Intelligence gives +1% direct skill damage and healing and 0.5% shorter skill cooldowns per point, up to 25 points.
 
@@ -56,12 +264,6 @@ Sidestep rush lanes, leave orange blasts and slip between purple shots. Teal mar
 
 Watch the ground for snares guarding the back line. Flank the traps, dodge stunning hits and take out swarm summoners early.
 
-[Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
-
-Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. For a desktop icon, right-click the original EXE and choose **Show more options → Send to → Desktop (create shortcut)**. Keep using this shortcut after updates. This build is unsigned. Windows may warn about the publisher.
-
-A new build triggers a ten-second notice in play. Press **Esc** to read it again. Save and exit when ready, then reload the browser or restart the Windows app. Windows players using manual updates can open **Options → Updates**.
-
 **Create Player ID** on the title screen to sync your current solo or internet expedition and difficulty unlocks. Choose 3–24 letters, numbers, underscores or hyphens and a unique four-digit PIN. It is separate from your room code. Do not reuse a financial PIN. There is no PIN reset in this playtest. After four failed attempts wait 15 minutes.
 
 Use **Save & Exit**, wait for **Synced**, then **Sign In** on the other device. If both devices have progress, choose the run to keep. Earned tiers are combined. Party names, saved builds and your reconnect key travel with the expedition. A private LAN run stays on its original host. Never share a Player ID and PIN. Signing out leaves the local save on that device. Offline play still works. Windows keeps a checked local backup and warns if saving fails.
@@ -72,7 +274,7 @@ The 44-second opening plays on launch. Press **Esc**, click, or press **A** on a
 
 ## Vanguard and the Glass Wastes
 
-Vanguard starts with an Ash Wolf. Its base health is 25% of your maximum HP, rounded to the nearest point. Each bite deals 6 damage plus 1 per 3 Strength. A fallen wolf returns after 30 seconds of active play. It costs no skill slot. The Legendary Brood Bell raises each summon spell’s limit by one. Only an equipped Bell lets Vanguard keep two wolves. More Bells do not stack.
+Vanguard starts with an Ash Wolf. At rank 1 its base health is 25% of your maximum HP, rounded to the nearest point. Each bite deals 6 damage plus 1 per 3 Strength. A fallen wolf returns after 30 seconds of active play. It costs no skill slot. The Legendary Brood Bell raises each summon spell’s limit by one. Only an equipped Bell lets Vanguard keep two wolves. More Bells do not stack.
 
 After the Bell Warden falls, loot the chest, trade or keep exploring. Click **Descend** at the lower left or press **Enter** when you’re finished. The clock stops and results open after every living, connected player agrees. Choose **Next descent** to see the Glass Wastes entrance and hear its theme. Everyone selects **Ready** there to enter. **Back to results** withdraws readiness. **Return to loot** cancels your departure vote and resumes exploration for everyone. **Tab** alone opens the battle record. Multiplayer groups have five minutes to regroup. Solo heroes face stronger enemies right away, up to Scorched at level 30.
 
@@ -206,7 +408,7 @@ Press **Esc** to open the game menu. The first press closes an open character sh
 
 Wear headphones. Enable the mic and hold **V** under Sound & Voice to hear yourself locally. Look for the level bar to move. If it stays flat, check Windows microphone permissions for desktop apps and try another input. The game does not record audio. Click out of text fields before testing.
 
-Windows internet rooms use a relay and do not carry voice. In a LAN or VPN lobby, hold **V** to speak to the entire group. After descent, only nearby living players can hear you. Walls muffle voices. **F6** toggles your mic and **F7** mutes incoming voices. Guests on HTTP browser invites can listen only.
+Windows internet rooms try direct gameplay with relay fallback. Voice remains limited to LAN or VPN on Windows. In a LAN or VPN lobby, hold **V** to speak to the entire group. After descent, only nearby living players can hear you. Walls muffle voices. **F6** toggles your mic and **F7** mutes incoming voices. Guests on HTTP browser invites can listen only.
 
 ## Default controls
 
