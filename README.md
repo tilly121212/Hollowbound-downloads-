@@ -1,4 +1,14 @@
-# Hollowbound for Windows · 0.11.60
+# Hollowbound for Windows · 0.11.61
+
+## 0.11.61 · Resonance
+
+Combat Test • A new sound for combat and exploration. Hear the draw, release and impact of ranged attacks. Armor, a block, a wound and a finishing blow have different sounds.
+
+Each boss and keeper has a signature impact. Listen for the change when a sovereign transforms. In False Choir each rune has its own tone, including repeats in a sequence.
+
+Each floor has its own ambience, footsteps and rolls. Listen for the first dodge charge coming back, a chest unlocking and gear settling into place. Close threats take priority over distant attacks.
+
+Existing Combat Test saves can continue. Voice performances, the soundtrack and combat balance are unchanged.
 
 ## 0.11.60 · Unbound
 
