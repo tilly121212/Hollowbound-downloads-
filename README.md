@@ -1,4 +1,10 @@
-# Hollowbound for Windows · 0.11.56
+# Hollowbound for Windows · 0.11.57
+
+## 0.11.57 · Four at the Throne
+
+Combat Test • When four heroes enter the Hollow King fight, guard waves now gain 4% HP per call after the first, up to 20%. Smaller teams still face 9% per call up to 45%.
+
+Play → Encounter Practice includes all five bosses, thirty mini-bosses and all challenges. F8 changes the encounter. F9 retries it.
 
 ## 0.11.56 · Crowns and Crossfire
 
