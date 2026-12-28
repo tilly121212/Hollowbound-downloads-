@@ -1,4 +1,20 @@
-# Hollowbound for Windows · 0.11.51
+# Hollowbound for Windows · 0.11.52
+
+## 0.11.52 · The King’s Guard
+
+Combat Test • Use the mouse wheel to zoom during play. The last three boss arenas are wider in new dungeons. A gold arrow points to a boss outside your view. Follow the teal paths and watch the final pulse.
+
+The Hollow King’s reinforcements open with a frost ring, a sweeping lane or a wedge. His first procession warning locks the list of guards you must kill for +35% boss damage. Gold crowns mark the last twelve while you still need kills. Reinforcements that arrive later cannot take away the bonus.
+
+Avoid every direct hit during a procession to recover 12% of your maximum life, up to 24 HP before healing penalties. A block counts as contact. On floors II–V another hit within 2.5 seconds hurts more. In party boss fights, watch for Dodge to mend and thin out reinforcements to restore healing.
+
+Star Court adds wave targets. Red Vigil empowers spells and summons against bosses and vault guardians. Inspect sets in Gear or Stats to see which pieces are missing. Spirit Flood ranks 3–5 protect your best one, two or three summons.
+
+New exploration perks help with pursuit, supplies and rescue. Prism lanterns improve area coverage. Clear Flame shortens slows and stuns. Every lantern upgrade still increases light radius.
+
+New music for the last three dungeons, weapon and spell sounds, directional warnings and distinct hit, block and defeat effects. Higher-resolution hero models and a browser resolution limit under Options.
+
+Roll indicators now follow guest movement immediately. Smaller network updates, Direct recovery, and less work during movement and shopping. Update everyone together. A saved dungeon keeps its existing layout.
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
