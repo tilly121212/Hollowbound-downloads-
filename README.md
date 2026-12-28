@@ -1,4 +1,10 @@
-# Hollowbound for Windows · 0.11.57
+# Hollowbound for Windows · 0.11.58
+
+## 0.11.58 · Voices of the Vaults
+
+Combat Test • Each of the 30 mini-bosses speaks when you enter the vault, calls out signature attacks and has final words when defeated. Listen for two different warnings from each keeper.
+
+Try any keeper in Play → Encounter Practice. F8 opens the picker and F9 retries the encounter.
 
 ## 0.11.57 · Four at the Throne
 
