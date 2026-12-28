@@ -1,4 +1,12 @@
-# Hollowbound for Windows · 0.11.59
+# Hollowbound for Windows · 0.11.60
+
+## 0.11.60 · Unbound
+
+Combat Test • Three new second forms. Watch the Briar Matron split into a fanged bloom, Iron Maw break free as a furnace beast, and the Hollow King fold into a six-winged eclipse.
+
+Each transformation has its own sound, movement, portrait and final collapse. You can still reposition during the change. The first attack keeps its existing timing.
+
+Play → Encounter Practice lets you jump to each boss. F8 opens the picker and F9 retries. Existing Combat Test saves can continue.
 
 ## 0.11.59 · The Second Throne
 
