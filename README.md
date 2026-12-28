@@ -1,4 +1,14 @@
-# Hollowbound for Windows · 0.11.61
+# Hollowbound for Windows · 0.11.62
+
+## 0.11.62 · Crossfire
+
+Combat Test • Reaping Hooks turn back. Crossfire sends two crossing volleys. Split Bloom fires three expanding bursts through alternating gaps. Sky Lances drop in two staggered rows.
+
+Look for shaped missile heads, bright cores, tapered trails and new warning marks. Fans and sunbursts cover more angles. Watch for the hooked return and head for the open eye of a bloom.
+
+Boss signatures change angle on repeat casts and carry a different animated emblem on each floor. Later Cinder Rain waves spiral and Razor Loom shifts to new angles.
+
+Continue your Combat Test save. Update everyone before hosting or joining a room.
 
 ## 0.11.61 · Resonance
 
