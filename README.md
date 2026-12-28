@@ -1,4 +1,12 @@
-# Hollowbound for Windows · 0.11.53
+# Hollowbound for Windows · 0.11.54
+
+## 0.11.54 · Break Formation
+
+Combat Test • Spread out at the final two bosses. Within 165 px of a teammate, expect wider attacks. With three or more heroes alive, watch for faster shots and the stamping mill’s new ring and sweep openers.
+
+Large fights reuse enemy targeting work and unchanged party rows. Windows guests unpack updates in the background. Hosts catching up after a hitch send the newest scheduled state.
+
+Resume your current save. Update the entire party before reconnecting.
 
 ## 0.11.53 · Clear the Lanes
 
