@@ -1,4 +1,12 @@
-# Hollowbound for Windows · 0.11.58
+# Hollowbound for Windows · 0.11.59
+
+## 0.11.59 · The Second Throne
+
+Combat Test • All five dungeon bosses now call out their signature attacks with two distinct warnings each.
+
+The Briar Matron, Iron Maw and Hollow King transform on their first defeat. Use the break to reposition. Watch for tightening vines, crossing presses or an eclipse with a shifting safe zone. Each second form has a different voice, stronger elite reinforcements and its own last words.
+
+Try them in Play → Encounter Practice. F8 opens the picker and F9 retries. Existing Combat Test runs can continue.
 
 ## 0.11.58 · Voices of the Vaults
 
