@@ -1,4 +1,22 @@
-# Hollowbound for Windows · 0.11.54
+# Hollowbound for Windows · 0.11.56
+
+## 0.11.56 · Crowns and Crossfire
+
+Combat Test • All five bosses and thirty vault keepers now open with distinct skill checks. Practice them in Play → Encounter Practice.
+
+Waves enter from four corners, rush up from the south, flank both sides, encircle you or breach from the north. Watch the marks before the wave arrives.
+
+Iron Maw and the Hollow King punish ignoring reinforcements. The King’s later companies get 9% more life per call, capped at +45%.
+
+Guests keep late turns and rolls through longer updates. Improved crowd rendering, landing checks and teammate movement. Update every seat before rejoining.
+
+## 0.11.55 · Encounter Practice
+
+Combat Test • Choose Play → Encounter Practice to jump to any of five bosses, thirty mini-bosses or five challenge types on each floor.
+
+Pick a ranged hero with trained skills, equipment and five tonics. Try a set from Dungeon II onward. F8 opens practice selection and F9 retries the same encounter.
+
+Solo practice is temporary. Your campaigns and unlocks stay untouched.
 
 ## 0.11.54 · Break Formation
 
