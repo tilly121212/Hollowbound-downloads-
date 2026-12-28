@@ -1,4 +1,12 @@
-# Hollowbound for Windows · 0.11.52
+# Hollowbound for Windows · 0.11.53
+
+## 0.11.53 · Clear the Lanes
+
+Combat Test • Multitarget attacks still hit every target. During boss patterns you’ll see fewer long trails from party members, with short sparks marking the other hits.
+
+Guests spend less time processing repeated hero builds in the final fight. Catching up after a slow frame no longer replays the last spell in a burst.
+
+Keep your current save. Update the whole party together before resuming.
 
 ## 0.11.52 · The King’s Guard
 
