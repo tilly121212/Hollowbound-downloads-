@@ -1,4 +1,12 @@
-# Hollowbound for Windows · 0.11.63
+# Hollowbound for Windows · 0.11.64
+
+## 0.11.64 · Hold the Line
+
+Combat Test • A busy boss arena now shares wall and wave placement calculations across the reinforcements. The renderer reuses crowd data while keeping the warning effects and individual enemy poses.
+
+Desktop guests combine catch-up movement into a single send per frame. Fast turns, rolls and queued orders stay in the input window. A fix for concurrent enemy validation addresses a crash seen with three guests.
+
+Continue your Combat Test save. Update everyone before hosting or joining a room.
 
 ## 0.11.63 · Steady Steps
 
