@@ -1,4 +1,12 @@
-# Hollowbound for Windows · 0.11.66
+# Hollowbound for Windows · 0.11.67
+
+## 0.11.67 · Spellstorm
+
+Combat Test • Heavy spell volleys reuse lingering effects between frames. New hits appear immediately. Enemy projectiles, movement and ground warnings keep their timing.
+
+Damage and healing numbers reuse their lettering as they animate. Large groups of affected guards keep their walking poses during debuffs.
+
+Download log now includes active spell effects and time spent drawing spell layers. Existing Combat Test saves can continue.
 
 ## 0.11.66 · Standing Orders
 
