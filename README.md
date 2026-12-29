@@ -1,4 +1,14 @@
-# Hollowbound for Windows · 0.11.62
+# Hollowbound for Windows · 0.11.63
+
+## 0.11.63 · Steady Steps
+
+Combat Test • Smoother projectile and patrol movement between guest updates. Bursts of movement input now preserve quick turns and rolls before repeated steps.
+
+Crowded rooms reuse more drawing work. The merchant panel stays in place as you move inside a slot. Windows compresses automatic Combat Test saves in the background.
+
+All five bosses, thirty vault keepers and three transformed bosses have a second version of their signature. Look for new patterns on alternate casts. Shifting Pillars also changes routes.
+
+Continue your Combat Test save. Update everyone before hosting or joining a room.
 
 ## 0.11.62 · Crossfire
 
