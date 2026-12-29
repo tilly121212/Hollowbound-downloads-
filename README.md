@@ -1,4 +1,14 @@
-# Hollowbound for Windows · 0.11.64
+# Hollowbound for Windows · 0.11.65
+
+## 0.11.65 · Under Siege
+
+Combat Test • Large waves share more placement and targeting calculations. Area hits, minions and chain attacks do less repeated work. Reinforcements still arrive together at full strength.
+
+Wave markers draw in a batch and the horn and arrival sounds load before battle. Fractional enemy HP no longer triggers repeated checks for imaginary hits.
+
+Host and guest logs include wave timing. Returning players discard stray movement and ready messages during host changes.
+
+Continue your Combat Test save. Update everyone before hosting or joining a room.
 
 ## 0.11.64 · Hold the Line
 
