@@ -1,4 +1,14 @@
-# Hollowbound for Windows · 0.11.69
+# Hollowbound for Windows · 0.11.70
+
+## 0.11.70 · Above the Fray
+
+Combat Test • Hear the boss score through the battle. The second movement carries through the transformation. Browser players can now set Music separately from Master on the title screen.
+
+Bows, impacts, boots and rolls have new material sounds. Armor catches warmer light. Clearer spell rings, projectile tips, health bars and grouped warnings make crowded fights easier to read.
+
+Large waves take fewer drawing commands. Desktop guests can prepare incoming updates while the scene draws. Healthy browser hosts can send up to 30 regular updates per second.
+
+Continue your current run. Update the whole party before rejoining.
 
 ## 0.11.69 · Wrath of the Five
 
