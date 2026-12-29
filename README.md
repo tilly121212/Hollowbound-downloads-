@@ -1,4 +1,12 @@
-# Hollowbound for Windows · 0.11.65
+# Hollowbound for Windows · 0.11.66
+
+## 0.11.66 · Standing Orders
+
+Combat Test • Large waves share more animation work. Distant guards keep moving between pose updates. Attacks, near misses and ground warnings keep their original timing.
+
+Windows internet rooms reuse validated checkpoints for routine autosaves. Save & Exit still captures the latest state. Existing Combat Test saves can continue.
+
+Download log now breaks down time spent drawing bodies, warnings, gauges and shots during waves. Please include both host and guest logs if a fight hitches.
 
 ## 0.11.65 · Under Siege
 
