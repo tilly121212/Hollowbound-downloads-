@@ -1,4 +1,12 @@
-# Hollowbound for Windows · 0.11.68
+# Hollowbound for Windows · 0.11.69
+
+## 0.11.69 · Wrath of the Five
+
+Combat Test • Each dungeon boss has its own two-part score. The Bell Warden and Sun Regent change music at 45% health. The Briar Matron, Iron Maw and Hollow King change when they transform.
+
+Mini-bosses and challenges each shuffle four tracks. Each set plays through before repeating. Try them in Play → Encounter Practice.
+
+Continue your current run. Update the whole party before rejoining.
 
 ## 0.11.68 · Trials of the Hollow
 
