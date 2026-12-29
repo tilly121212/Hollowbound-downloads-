@@ -1,4 +1,14 @@
-# Hollowbound for Windows · 0.11.67
+# Hollowbound for Windows · 0.11.68
+
+## 0.11.68 · Trials of the Hollow
+
+Combat Test • Find 13 new movement challenges and new Cinder Rain patterns. Each dungeon has a signature room. Your current floor keeps its layout.
+
+Tackle traps alone or with friends. Lead charges into bone pillars, turn mirrors, dodge your past footsteps and catch a changing banquet. Clean clears earn the higher reward where the floor allows.
+
+Practice → Challenges has three pages with all 18 trials. F8 reopens the list. F9 retries. Practice uses a temporary solo hero.
+
+New Blender props, 16 sound cues and two original scores. Listen for Twelve Locks in challenges and Iron Dirge in boss and mini-boss fights.
 
 ## 0.11.67 · Spellstorm
 
