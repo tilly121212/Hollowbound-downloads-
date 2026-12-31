@@ -1,4 +1,99 @@
-# Hollowbound for Windows · 0.11.70
+# Hollowbound for Windows · 0.11.83
+
+[Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
+
+Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. For a desktop icon, right-click the original EXE and choose **Show more options → Send to → Desktop (create shortcut)**. Keep using this shortcut after updates. This build is unsigned. Windows may warn about the publisher.
+
+A new build triggers a ten-second notice in play. Press **Esc** to read it again. Save and exit when ready, then reload the browser or restart the Windows app. Windows players using manual updates can open **Options → Updates**.
+
+[Game modes and saving](#main-or-auto-battler) · [Controller](#controller) · [Maps and discoveries](#maps-and-discoveries)
+
+## 0.11.83 · A New Main
+
+- Combat Test is now Main. Move and roll while your hero attacks and casts automatically. Choose Auto Battler under Play for the original hands-off room fights.
+- Your two runs stay separate. Resume Main opens your Combat Test save on this device. Auto Battler keeps your original Main save and its existing Player ID sync.
+- Hero gear, crowded fights and spells now need fewer drawing commands. Fixed stray death effects during rapid reinforcement waves.
+- The host does less repeated work to send matching frames to multiple guests. Both Windows and browser clients can continue their existing runs.
+
+## Previous releases
+
+Earlier patch notes use the old mode names. Read “Combat Test” as Main and the original “Main” as Auto Battler.
+
+## 0.11.82 · Armies of the Deep
+
+- All five bosses and 30 keepers have a new moving attack. Watch for the bell’s swing, the returning hook and the Hollow King’s orbit. Transformed bosses have their own patterns.
+- The last three dungeons have new enemies and distinct attack rhythms. Watch for the Iron Maw’s Piston Golem and Molten Bell, then the Hollow King’s Ivory Knight and Veiled Queen.
+- Crowded fights now share more drawing work. Leaving a battle clears old hero views. Spectators can see shots and enemy deaths, and pausing preserves attack timing.
+- Combat Test requires matching combat rules online. Update the whole group before joining. Fixed guest freezes after ice attacks, duplicate hits after rejoining, and a host change during descent.
+- Download Log now records how many enemies are drawn or skipped, hero rendering work, hallway visibility checks and the names of active boss attacks.
+
+## 0.11.81 · The Crowned Court
+
+- On Hard, Nightmare and Hell, the host can choose the Hollow King, the previous winning heroes with their actual builds, or Crowned Champions with coordinated boss attacks.
+- The five sovereigns and 30 keepers have distinct attack schedules. The Bell Warden and Iron Maw charge more often. The final court can drop ice blocks that briefly freeze heroes who stay under the marked impacts.
+- Anthony’s Cat Caller has three new lines while roaming. Nearby players can hear him between fights.
+- Choose Performance under Options → Display to reduce the render cost of hero images and floor detail. Download Log now captures the frames leading into a hitch, rendering workload, and the current room and reinforcement state.
+
+## 0.11.80 · Watch the Survivors
+
+- When you fall, the camera follows a living player. If you are in a party, it follows your party members.
+- Press U for the next player or Shift + U for the previous player. You can also use the on-screen arrows or the controller D-pad. Select Your body or press D-pad Down to look at your fallen hero.
+- If a player falls or leaves, the camera finds another survivor. A revive returns control to your own hero.
+
+## 0.11.79 · Emote Wheel
+
+- Eight hero animations are available from the emote wheel: Wave, Bow, Cheer, Point, Shrug, Salute, Laugh and Dance.
+- Press Z and click a gesture. On controller, press LT, aim with a stick and press A. Emotes are available outside combat and visible to nearby players.
+
+## 0.11.78 · Chest Reliability
+
+- Reopening the same chest keeps your personal rewards in place.
+- Ravens and their Cat Caller equivalents attack the nearest living enemy.
+- Opening a chest stops movement input. Once open, you can loot from slightly farther away in the same room.
+
+## 0.11.77 · Join the Expedition
+
+- Choose your player name and hero on Join a Group, including when the expedition is already underway.
+- Reconnecting to an existing seat restores your hero and progress. Up to four players can join the same run.
+
+## 0.11.76 · Sound Check
+
+- Use Test microphone in Sound & Voice on Windows or Voice settings in your browser. Speak for three seconds. The meter and playback are private, even with chat off.
+- Check Direct voice in the lobby before starting a run. Browser lobby chat now works between connected players, even when the game clock is stopped.
+- Enable your mic separately and hold V to talk. After descent, stay near another living player. Internet voice requires Direct.
+- Your saves carry over. Update the whole party before resuming.
+
+## 0.11.75 · The Second Voice
+
+- Combat Test • Each INT adds 1% spell power and cuts cooldowns by 0.6%. Shields, buffs, control and totem duration now benefit. Basic weapon attacks are unchanged.
+- Summons gain 0.5% health and damage per INT. These bonuses count up to 25 INT, including gear. Your hero sheet shows the totals.
+- Weakness now reduces boss signatures and volleys that previously ignored it.
+- The Briar Matron, Iron Maw and Hollow King return with a larger health bar, harder hits and more frequent reinforcements. Their first phases are unchanged.
+- Listen for 30 new boss and keeper voices and five remixed performances.
+
+Keep your save. Have everyone update before resuming a party run. On Windows, open **Options → Updates** and restart when the update is ready.
+
+## 0.11.74 · A Clean Return
+
+Choose **Play → Multiplayer → Join** to follow an invitation. If the code matches an old save, Join still connects to the live host. Choose **Resume** to open your saved expedition. Update the whole party before playing together. Your current run carries over.
+
+Stationary heroes need fewer redraws. Attacks, rolls, gear changes and movement still update immediately. In crowded rooms, guest movement can reuse the latest collision checks. We’re still tracking frame spikes. If you see a jump, use **Download log** on both computers after the same wave. Logs now distinguish the largest camera movement from the longest frame.
+
+## 0.11.73 · The Kings Speak
+
+Combat Test adds individual boss calls, new hero and weapon sounds, clearer guards on warning floors, and new challenge guides. The Orrery replaces the old memory game. Choose Practice to learn a challenge, or select the speaker button on its guide. Weapons can complete sets. Equip three distinct Epic or better pieces from each of two families to activate two complete sets.
+
+## 0.11.72 · Night Watch
+
+Combat Test enemies take steadier steps when several movement updates arrive together. Crowds and spell volleys also have less repeated drawing work. You can resume your run. Have the whole party update before rejoining.
+
+Long hitches can still occur. If one happens, use **Download log** on the host and guest after the same wave. Include the boss, room and connection type.
+
+## 0.11.71 · Holding the Line
+
+Combat Test now spends less time on stacked hits, distant enemies and party models. Continue your current run. Update everyone before starting a new session together.
+
+If you notice a hitch, use **Download log** on both PCs after the same wave. Note the room, who was hosting and whether you were using Direct or relay. The log records drawing work at the worst frame and during reinforcements.
 
 ## 0.11.70 · Above the Fray
 
@@ -22,7 +117,7 @@ Continue your current run. Update the whole party before rejoining.
 
 Combat Test • Find 13 new movement challenges and new Cinder Rain patterns. Each dungeon has a signature room. Your current floor keeps its layout.
 
-Tackle traps alone or with friends. Lead charges into bone pillars, turn mirrors, dodge your past footsteps and catch a changing banquet. Clean clears earn the higher reward where the floor allows.
+Tackle traps alone or with friends. Lead charges into bone pillars, turn mirrors, dodge your past footsteps and catch stars between the blades of the Orrery. Read the card at each challenge door, or use its speaker for a spoken lesson. Clean clears earn the higher reward where the floor allows.
 
 Practice → Challenges has three pages with all 18 trials. F8 reopens the list. F9 retries. Practice uses a temporary solo hero.
 
@@ -169,12 +264,6 @@ New exploration perks help with pursuit, supplies and rescue. Prism lanterns imp
 New music for the last three dungeons, weapon and spell sounds, directional warnings and distinct hit, block and defeat effects. Higher-resolution hero models and a browser resolution limit under Options.
 
 Roll indicators now follow guest movement immediately. Smaller network updates, Direct recovery, and less work during movement and shopping. Update everyone together. A saved dungeon keeps its existing layout.
-
-[Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
-
-Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep the PCK and Browser folder beside it. For a desktop icon, right-click the original EXE and choose **Show more options → Send to → Desktop (create shortcut)**. Keep using this shortcut after updates. This build is unsigned. Windows may warn about the publisher.
-
-A new build triggers a ten-second notice in play. Press **Esc** to read it again. Save and exit when ready, then reload the browser or restart the Windows app. Windows players using manual updates can open **Options → Updates**.
 
 ## 0.11.51 · The Five Rites
 
@@ -424,25 +513,32 @@ Level-ups put a rising gold crown over the hero and show the new level and unloc
 
 Windows hosts and guests can choose **Download log** in the lobby, Escape menu or main menu. Each click saves a JSON report in the current Windows user’s Downloads folder. After leaving a run, the last report is available from the main menu, including after a normal restart. For a multiplayer issue, send the host and affected guest reports from the same run.
 
-## Play → Main or Combat Test
+## Main or Auto Battler
 
-Choose **Play → ‹ Main ›** to switch to **Combat Test**, then choose Solo or host a group. Click the selector again to return to Main. Everyone in a test room needs this build. The host chooses the rules. A run keeps those rules on Resume and host migration. Your test save stays on this device, separate from the regular save and Player ID. Start Main only if you intend to play or replace your normal save.
+Choose the mode under **Play** before you start or join a run. Everyone should update and select the same mode as the host. Both modes keep formation setup, automatic attacks and automatic spells.
 
-The red **ROOM POWER** at the door should match the setup screen for the same entrants. Inspect enemies, place the party and prepare supplies as usual. After Start, use WASD or the left stick to move and dodge. Your weapon automatically attacks the nearest enemy in reach. The fine circle marks reach. Spells and gear still trigger on their own timers.
+- **Main** continues your Combat Test run on this device. Move during fights, tap **Shift** while moving to roll and hold **Ctrl** for precise steps.
+- **Auto Battler** continues your original Main save. Heroes move automatically in room fights. Hold **Shift** to sprint or **Ctrl** to sneak in the halls.
+
+Each mode has its own save. Resume and host migration preserve the rules of that run. Main runs stay on the device where you played. Player ID sync for runs applies to Auto Battler.
+
+The red **ROOM POWER** at the door should match the setup screen for the same entrants. Inspect enemies, place the party and prepare supplies as usual. In Main, use WASD or the left stick to move and dodge after Start. Your weapon automatically attacks the nearest enemy in reach. The fine circle marks reach. Spells and gear still trigger on their own timers.
 
 Sidestep rush lanes, leave orange blasts and slip between purple shots. Teal marks openings through the Bell Warden’s Grave Tide and the Sun Regent’s Sand Sweep. You can stand inside the small teal center of Sunburst. Keep watching for overlapping attacks. In the halls, patrols and warned ambushes can field triple the Main group where there is room. Main keeps its usual rules.
 
 Watch the ground for snares guarding the back line. Flank the traps, dodge stunning hits and take out swarm summoners early.
 
-**Create Player ID** on the title screen to sync your current solo or internet expedition and difficulty unlocks. Choose 3–24 letters, numbers, underscores or hyphens and a unique four-digit PIN. It is separate from your room code. Do not reuse a financial PIN. There is no PIN reset in this playtest. After four failed attempts wait 15 minutes.
+Choose **Create Player ID** on the title screen to sync an Auto Battler solo or internet run and your difficulty unlocks. Choose 3–24 letters, numbers, underscores or hyphens and a unique four-digit PIN. It is separate from your room code. Do not reuse a financial PIN. There is no PIN reset in this playtest. After four failed attempts wait 15 minutes.
 
-Use **Save & Exit**, wait for **Synced**, then **Sign In** on the other device. If both devices have progress, choose the run to keep. Earned tiers are combined. Party names, saved builds and your reconnect key travel with the expedition. A private LAN run stays on its original host. Never share a Player ID and PIN. Signing out leaves the local save on that device. Offline play still works. Windows keeps a checked local backup and warns if saving fails.
+To move an Auto Battler run, use **Save & Exit**, wait for **Synced**, then **Sign In** on the other device. If both devices have progress, choose the run to keep. Earned tiers are combined. Party names, saved builds and your reconnect key travel with the expedition. A private LAN run stays on its original host. Never share a Player ID and PIN. Signing out leaves the local save on that device. Offline play still works. Windows keeps a checked local backup and warns if saving fails.
 
-Normal is available now. Hard, Nightmare and Hell are grayed out until the host has beaten Dungeon 5 on the previous difficulty. The current playtest ends at Dungeon 2. Clearing the Glass Wastes does not unlock Hard. Resume keeps the original difficulty.
+Normal is available now. Hard, Nightmare and Hell are grayed out until the host has beaten Dungeon 5 on the previous difficulty. Main spans five dungeons. Above Normal the host can choose how to face the previous winners when a winning party is available. Resume keeps the original difficulty.
 
 The 44-second opening plays on launch. Press **Esc**, click, or press **A** on a controller to skip. In **Options → Updates**, scroll down from the newest patch to the first playable build.
 
 ## Vanguard and the Glass Wastes
+
+Vanguard and Ironbound are available for new Auto Battler runs. Main currently uses ranged heroes.
 
 Vanguard starts with an Ash Wolf. At rank 1 its base health is 25% of your maximum HP, rounded to the nearest point. Each bite deals 6 damage plus 1 per 3 Strength. A fallen wolf returns after 30 seconds of active play. It costs no skill slot. The Legendary Brood Bell raises each summon spell’s limit by one. Only an equipped Bell lets Vanguard keep two wolves. More Bells do not stack.
 
@@ -454,11 +550,11 @@ See **Options → Updates** for installed patch notes, even offline.
 
 Look for **ROOM POWER** in red at the top of the screen near a hostile door and during formation. Higher numbers mean tougher encounters. Compare doors with the same group. The rating scales with the living party expected to enter, so forcing entry alone can change it. Movement challenges use hazard timing and precision. Door Sight still determines which enemies you can identify.
 
-Press **N** to enlarge the map. Your white dot and gold ring stay bright even at 10% map opacity.
+Press **M** to enlarge the map. If you changed the binding, check **Options → Hotkeys**. Your white dot and gold ring stay bright even at 10% map opacity.
 
 ## Saving your run
 
-Choose **Esc → Save & Exit** to save immediately and return to the title. Choose **Play → Resume** to return. Starting another expedition replaces the save. On Windows, **Exit Game** closes the app from the title or Play menu. A private LAN guest sees **Leave run** because only the host can save a LAN session. Internet players each keep a local checkpoint.
+Choose **Esc → Save & Exit** to save immediately and return to the title. Choose **Play → Resume** to return. Starting another expedition replaces the save for the selected mode. On Windows, **Exit Game** closes the app from the title or Play menu. A private LAN guest sees **Leave run** because only the host can save a LAN session. Internet players each keep a local checkpoint.
 
 ## First time playing?
 
@@ -507,7 +603,7 @@ You can equip a rank-one skill relic alongside the same trained skill or mastery
 
 When you discover a location, the corner map doubles in width and height, highlights the discovery and returns to your hero.
 
-Press **N** to bring up the map while moving. Drag **Opacity** at the bottom right from 10% to 100%. Your choice stays on this device. With a controller, use **View**, point with the right stick and drag with RT. The small map stays bright.
+Press **M** to bring up the map while moving. Drag **Opacity** at the bottom right from 10% to 100%. Your choice stays on this device. With a controller, use **View**, point with the right stick and drag with RT. The small map stays bright.
 
 A map piece reveals terrain and red seal locations to everyone. The finder and their party also get gold merchants, blue challenges and wells. A teal check confirms a seal your group cleared. Discoveries stay with you after a split. Live teammate dots only show for current party members. Fallen heroes remain visible to everyone.
 
@@ -537,7 +633,8 @@ Use a standard gamepad. Button names follow the Xbox layout. In a run, press **M
 | --- | --- |
 | Move • Point | Left stick • Right stick |
 | Interact • Back • Menu | A • B • Menu |
-| Sprint • Sneak | Hold RB • Hold LB |
+| Main · Roll • Precision move | Tap RB • Hold LB |
+| Auto Battler · Sprint • Sneak | Hold RB • Hold LB |
 | Inventory • Skills | X • Y |
 | Party • Battle record | Click left stick • Click right stick |
 | Map • Supplies 1–4 | View • D-pad up, right, down, left |
@@ -556,7 +653,7 @@ Point at a portrait with the stick and press **A** to select your hero.
 
 ### Returning to a run
 
-The game keeps one local autosave. Internet players each save a copy every two seconds. A connected guest with an up-to-date checkpoint can take over automatically if the host disconnects. Allow several seconds. **Play → Resume** reconnects you to a live room or reopens your saved group. Share the code and let friends reclaim heroes by name, class and level. Saved heroes keep their builds. The host selects **Continue run** when everyone present is ready.
+The game keeps one local autosave per mode. Internet players each save a copy every two seconds. A connected guest with an up-to-date checkpoint can take over automatically if the host disconnects. Allow several seconds. **Play → Resume** reconnects you to a live room or reopens your saved group. Share the code and let friends reclaim heroes by name, class and level. Saved heroes keep their builds. The host selects **Continue run** when everyone present is ready.
 
 Solo Resume continues directly. LAN and private invites save on the original host only. If that host leaves, guests disconnect and need the reopened host address or a fresh invitation. Keep the same version on every device.
 
@@ -576,14 +673,14 @@ Press **Esc** to open the game menu. The first press closes an open character sh
 
 **Sound & Voice** sets master and music volume, output device, microphone and incoming voice level. Plug in your headset and click **Refresh devices**. Select Default to follow Windows. Settings are saved locally. The microphone always starts disabled.
 
-Wear headphones. Enable the mic and hold **V** under Sound & Voice to hear yourself locally. Look for the level bar to move. If it stays flat, check Windows microphone permissions for desktop apps and try another input. The game does not record audio. Click out of text fields before testing.
+Wear headphones. Open **Options → Sound & Voice → Test microphone** from the title or Esc menu. In the lobby select **Group & voice**. Speak for three seconds. Check the meter and listen for your voice. You can stop early. The test temporarily uses your selected input, keeps the clip in memory, plays it only on your device and discards it. It works with chat off. A flat meter means you should check the selected input, headset mute switch and Windows microphone access for desktop apps. If the meter moves but playback is silent, check Master and Output device.
 
-Windows internet rooms try direct gameplay with relay fallback. Voice remains limited to LAN or VPN on Windows. In a LAN or VPN lobby, hold **V** to speak to the entire group. After descent, only nearby living players can hear you. Walls muffle voices. **F6** toggles your mic and **F7** mutes incoming voices. Guests on HTTP browser invites can listen only.
+For live chat, enable your mic separately, leave the name field and hold **V** in the lobby. Take turns before you descend. Internet chat needs a Direct voice connection to the host. A relay can keep gameplay running when voice is offline. After descent, close Options and stay close to another living player. Walls muffle voices. **F6** toggles your mic and **F7** mutes incoming voices. Private LAN invites still support native voice. Guests on HTTP browser invites can listen only. If both private tests work but you cannot hear one another, check Direct, mute and Incoming voice volume. Download both logs immediately after trying to talk.
 
 ## Default controls
 
-- **WASD** move, **Shift** sprint, **Ctrl** sneak on Windows or **Space** in a browser, **E** interact, **Enter** confirm formation and start a fight.
-- **H** character, **I** inventory, **K** skills, **J** nearby items, **1–4** quick supplies, **N** map.
+- **WASD** move, **Shift** roll, **Ctrl** precision move, **E** interact, **Enter** confirm formation and start a fight.
+- **H** character, **I** inventory, **K** skills, **J** nearby items, **1–4** quick supplies, **M** map.
 - **G** join a nearby party, **P** party menu, **Tab** combat report. The live meter shows damage, effective healing and damage blocked per second over about three seconds. Look for the sword, cross and shield beside each party member.
 - **Esc** closes a panel or opens the game menu.
 
