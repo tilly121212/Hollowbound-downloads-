@@ -1,4 +1,4 @@
-# Hollowbound for Windows · 0.11.83
+# Hollowbound for Windows · 0.11.84
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
@@ -7,6 +7,11 @@ Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep t
 A new build triggers a ten-second notice in play. Press **Esc** to read it again. Save and exit when ready, then reload the browser or restart the Windows app. Windows players using manual updates can open **Options → Updates**.
 
 [Game modes and saving](#main-or-auto-battler) · [Controller](#controller) · [Maps and discoveries](#maps-and-discoveries)
+
+## 0.11.84 · Two Ways to Play
+
+- Protect Auto Battler saves when a Player ID sync finishes during the tutorial. Main keeps its own local run.
+- Browser hosts now see the right movement shortcuts for the selected mode. Invalid enemy stats are rejected before a fight loads.
 
 ## 0.11.83 · A New Main
 
