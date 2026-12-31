@@ -1,4 +1,4 @@
-# Hollowbound for Windows · 0.11.85
+# Hollowbound for Windows · 0.11.86
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
@@ -7,6 +7,13 @@ Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep t
 A new build triggers a ten-second notice in play. Press **Esc** to read it again. Save and exit when ready, then reload the browser or restart the Windows app. Windows players using manual updates can open **Options → Updates**.
 
 [Game modes and saving](#main-or-auto-battler) · [Controller](#controller) · [Maps and discoveries](#maps-and-discoveries)
+
+## 0.11.86 · Beyond the Gate
+
+- Gather your living, connected party on one cleared waygate. Choose Fight to set formation at an uncleared destination. Back out before combat to return together. Win to open the way through.
+- Travel between cleared waygates still moves just you and your summons. Main GPS follows the shortest walking route, including fights and waygate shortcuts.
+- New Main dungeons target 48, 38, 31, 25 and 20 rooms. Combat arenas keep their size. Room clears pay more XP on the first four new floors to keep level 75 in reach before the final boss.
+- Your current saved floor stays intact. The next descent uses the new layout. Update everyone before playing together.
 
 ## 0.11.85 · Fire and Steel
 
@@ -489,7 +496,7 @@ Combat Test hallway kills give 60% less base XP on both floors. Crypt clears giv
 
 The Bell Warden strikes the center and then the surrounding ring. The Sun Regent rotates three danger lanes for a second strike. Vault keepers gain one of these patterns. Floor bosses have 30% more HP and hit 24% harder. Keepers have 22% more HP and hit 20% harder. Ruined walls and combat fissures block movement and interrupt charges.
 
-Your newest personal map pin plots a walking route in Combat Test. Follow the turns or use a discovered, cleared waygate when it shortens the route. An uncleared room can be approached at its entrance.
+Your party’s newest active pin plots a route in Main. Follow the turns or use a discovered, cleared waygate when it shortens the route. An uncleared room can be approached at its entrance.
 
 ## 0.11.21 · Holding the line
 
@@ -582,7 +589,13 @@ The Warden and Sun Regent hit harder as dungeon threat rises. Watch the guards o
 
 ## Waygates
 
-Each dungeon has five numbered violet circles. Clear a waygate room to activate it. Stand on the circle, press **E** and click a linked destination on the right. You and your summons travel together. Other players choose when to follow. Your party shares links and you keep them if you split up. Finding a room on a map piece alone will not unlock travel.
+Look for numbered violet circles. Map pieces and discoveries reveal destinations to everyone. Clear a room to activate its pad, stand on the circle and press **E**.
+
+- **Travel** takes you and your summons to another cleared gate. You can use this to meet up.
+- **Fight** opens formation inside the destination. Gather all living, connected party members on the same starting pad. The panel shows who is missing. Anyone there can select the fight once everyone arrives. Solo players can enter immediately.
+- Prepare supplies and move your heroes. **Back out** returns the group to the starting pad. **Start** locks the room. Defeat the enemies to use the exits and the new gate. A room already occupied by another fight shows **In use**.
+
+The newest party pin in Main charts the shortest walking route using discovered waygates. If you reach a closed door, clear the room there. For a waygate jump, follow the gate number and choose **Fight** or **Travel**. Guidance continues after the encounter.
 
 ## Exploration and summons
 
