@@ -1,4 +1,4 @@
-# Hollowbound for Windows · 0.11.87
+# Hollowbound for Windows · 0.11.88
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
@@ -7,6 +7,22 @@ Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep t
 A new build triggers a ten-second notice in play. Press **Esc** to read it again. Save and exit when ready, then reload the browser or restart the Windows app. Windows players using manual updates can open **Options → Updates**.
 
 [Game modes and saving](#main-or-auto-battler) · [Controller](#controller) · [Maps and discoveries](#maps-and-discoveries)
+
+## 0.11.88 · Six at the Gate
+
+- Bring up to five friends. Six heroes can join a run, set formation, share markers, claim rewards and descend together. Unready players who leave a fresh lobby free their seats.
+- Choose one of three save slots under Play. Each holds a solo or group run. Your existing run stays in slot 1. Main and Auto Battler have separate slots on this device. Only Auto Battler slot 1 syncs via Player ID.
+- Open the Compendium below Tutorial or from the Escape menu. Search heroes, skill ranks, items, sets, enemies, bosses and challenges. Opening it leaves the dungeon running unless someone pauses.
+- Practise movement, dodge rolls, party navigation, room combat, looting and upgrades in the updated tutorial. Your saves stay untouched.
+- Later floors hit harder and attack faster. Weapon tiers strengthen basic hits, spells and summons. Build for both crowd control and boss damage. Larger groups earn extra rewards and face tougher encounters.
+- Rooms and secret vaults in IV and V have tougher enemies that recover sooner. Iron Maw calls stronger reinforcements after transforming.
+- Vanguard and Wayfarer recover less health. Cleave, Caltrops, Tripwire and thorn masteries hit 6–10 targets by rank. Sun Dial and Star Court raise the limit.
+- Full set combinations need specific Ascendant gear to reach their peak. Look for Star Glass with Gale Hunt, Sun Dial with Star Court and Red Vigil, or Wisp Cage with Bone Choir and Red Vigil. Hover a set or check the Compendium for exact bonuses.
+- Fixed a conflict between chest pickups and Rally Stone invitations. Chest transfers in some rooms could silently fail.
+
+Everyone should update before the host reopens a group. In **Play**, choose your mode and slot. Use **Resume** to return to that expedition. A new expedition replaces only the slot you selected. To keep your old group, start solo in a different slot.
+
+In the Compendium, choose a category and search by name or effect. Choose a hero, then open a skill for its trigger, cooldown, rank costs and effects. Follow an item to its set to see which other pieces fit. **Back** retraces the links. **Esc** closes the guide. The guide describes Main combat rules.
 
 ## 0.11.87 · Ink and Iron
 
@@ -553,7 +569,7 @@ Choose the mode under **Play** before you start or join a run. Everyone should u
 - **Main** continues your Combat Test run on this device. Move during fights, tap **Shift** while moving to roll and hold **Ctrl** for precise steps.
 - **Auto Battler** continues your original Main save. Heroes move automatically in room fights. Hold **Shift** to sprint or **Ctrl** to sneak in the halls.
 
-Each mode has its own save. Resume and host migration preserve the rules of that run. Main runs stay on the device where you played. Player ID sync for runs applies to Auto Battler.
+Each mode has three slots. Choose one before starting, joining or resuming a run. Player ID syncs permanent unlocks and Auto Battler slot 1 for solo and internet runs. The other five slots stay local. Host migration keeps the current mode.
 
 The red **ROOM POWER** at the door should match the setup screen for the same entrants. Inspect enemies, place the party and prepare supplies as usual. In Main, use WASD or the left stick to move and dodge after Start. Your weapon automatically attacks the nearest enemy in reach. The fine circle marks reach. Spells and gear still trigger on their own timers.
 
@@ -561,7 +577,7 @@ Sidestep rush lanes, leave orange blasts and slip between purple shots. Teal mar
 
 Watch the ground for snares guarding the back line. Flank the traps, dodge stunning hits and take out swarm summoners early.
 
-Choose **Create Player ID** on the title screen to sync an Auto Battler solo or internet run and your difficulty unlocks. Choose 3–24 letters, numbers, underscores or hyphens and a unique four-digit PIN. It is separate from your room code. Do not reuse a financial PIN. There is no PIN reset in this playtest. After four failed attempts wait 15 minutes.
+Choose **Create Player ID** on the title screen to sync an Auto Battler solo or internet run in slot 1 and your difficulty unlocks. Choose 3–24 letters, numbers, underscores or hyphens and a unique four-digit PIN. It is separate from your room code. Do not reuse a financial PIN. There is no PIN reset in this playtest. After four failed attempts wait 15 minutes.
 
 To move an Auto Battler run, use **Save & Exit**, wait for **Synced**, then **Sign In** on the other device. If both devices have progress, choose the run to keep. Earned tiers are combined. Party names, saved builds and your reconnect key travel with the expedition. A private LAN run stays on its original host. Never share a Player ID and PIN. Signing out leaves the local save on that device. Offline play still works. Windows keeps a checked local backup and warns if saving fails.
 
@@ -589,7 +605,7 @@ Press **M** to enlarge the map. If you changed the binding, check **Options → 
 
 ## Saving your run
 
-Choose **Esc → Save & Exit** to save immediately and return to the title. Choose **Play → Resume** to return. Starting another expedition replaces the save for the selected mode. On Windows, **Exit Game** closes the app from the title or Play menu. A private LAN guest sees **Leave run** because only the host can save a LAN session. Internet players each keep a local checkpoint.
+Choose **Esc → Save & Exit** to save immediately and return to the title. Choose **Play → Resume** to return. Starting another expedition replaces the selected slot in the current mode. On Windows, **Exit Game** closes the app from the title or Play menu. A private LAN guest sees **Leave run** because only the host can save a LAN session. Internet players each keep a local checkpoint.
 
 ## First time playing?
 
@@ -660,7 +676,7 @@ Three matching symbols give +1 to two different random attributes. A miss takes 
 
 Drag a packed item outside the character window to drop it. Drag it into an open chest to leave it there. Anyone nearby can pick up ground items with **E** (controller **A**). The closest action gets the key prompt. **J** opens Nearby to choose an item. Right-click a packed item for actions, including **Sell** at a merchant. Right-click worn gear to unequip. Drops and sales happen immediately. Forgetting a skill still requires a second click.
 
-Merchants display four random lanterns above their other goods. Everyone sees the same four. Each can be sold once, and each hero can buy one per merchant for 12 gold. Select a lantern to buy it. Bonuses last through both floors and cannot stack with a copy you own. Purchases add one light tier up to tier 4. Every third hostile room clear still raises light for free.
+Merchants display six random lanterns above their other goods. Everyone sees the same six. Each can be sold once, and each hero can buy one per merchant for 12 gold. Select a lantern to buy it. Bonuses last through both floors and cannot stack with a copy you own. Purchases add one light tier up to tier 4. Every third hostile room clear still raises light for free.
 
 Each merchant has one page of 18 goods. Every point of Luck gives a 1% chance to improve eligible gear by one tier, capped at 30%. A teal plus marks the upgrade. Checking again never rerolls a shelf. The first buyer claims the item for the listed price. Select an item to inspect it, then choose **Buy** or double-click its icon to purchase immediately.
 
@@ -694,7 +710,7 @@ Point at a portrait with the stick and press **A** to select your hero.
 
 ### Returning to a run
 
-The game keeps one local autosave per mode. Internet players each save a copy every two seconds. A connected guest with an up-to-date checkpoint can take over automatically if the host disconnects. Allow several seconds. **Play → Resume** reconnects you to a live room or reopens your saved group. Share the code and let friends reclaim heroes by name, class and level. Saved heroes keep their builds. The host selects **Continue run** when everyone present is ready.
+The game keeps three local autosaves per mode. Internet players each save a copy every two seconds. A connected guest with an up-to-date checkpoint can take over automatically if the host disconnects. Allow several seconds. **Play → Resume** reconnects you to a live room or reopens your saved group. Share the code and let friends reclaim heroes by name, class and level. Saved heroes keep their builds. The host selects **Continue run** when everyone present is ready.
 
 Solo Resume continues directly. LAN and private invites save on the original host only. If that host leaves, guests disconnect and need the reopened host address or a fresh invitation. Keep the same version on every device.
 
