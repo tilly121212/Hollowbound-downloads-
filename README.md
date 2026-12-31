@@ -1,4 +1,4 @@
-# Hollowbound for Windows · 0.11.84
+# Hollowbound for Windows · 0.11.85
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
@@ -7,6 +7,15 @@ Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep t
 A new build triggers a ten-second notice in play. Press **Esc** to read it again. Save and exit when ready, then reload the browser or restart the Windows app. Windows players using manual updates can open **Options → Updates**.
 
 [Game modes and saving](#main-or-auto-battler) · [Controller](#controller) · [Maps and discoveries](#maps-and-discoveries)
+
+## 0.11.85 · Fire and Steel
+
+- Main brings back Vanguard and Ironbound. All nine steel weapons now strike at range. A blade sends a crescent, Stormbrand chains lightning and Dawn Maul splits the ground.
+- Vanguard hunts wounded enemies with his Ash Wolf. Train Hunting Ground to reward the pack. Ironbound spreads fire with Kindle and spends heat on Splinterforge. Try Coal Fang, Sun Hammer, Sun Dial and Pyre Court.
+- Follow the newest party pin on the Main minimap and dungeon floor. Each hero gets directions from their own position. The trail stops at a locked waygate door and continues after the fight.
+- Pins expire after five minutes of play. Turning corners and drawing hallway aggro reuse the route.
+
+In **Main**, your party follows its latest pin. The map and floor show the next turn for each hero. A door prompt means clear the room first. Depart from a cleared waygate and follow the trail again at the far end. Removing a pin restores the previous active destination. Each pin lasts five minutes of play, including its copy on a former teammate’s map. Pause and time offline do not count.
 
 ## 0.11.84 · Two Ways to Play
 
@@ -543,7 +552,9 @@ The 44-second opening plays on launch. Press **Esc**, click, or press **A** on a
 
 ## Vanguard and the Glass Wastes
 
-Vanguard and Ironbound are available for new Auto Battler runs. Main currently uses ranged heroes.
+Vanguard and Ironbound can play either mode. In **Main**, try **Practice → Dungeon II → Ironbound → Set** for a Pyre Court build. Kindle starts with a single jump. Two distinct Pyre Court pieces add one jump. Three different Epic or better pieces add three instead. Coal Fang adds one more jump. Sun Hammer adds 12 pixels of reach per jump, or use a Rare or better Sun Dial for reach with either weapon. Choose Splinterforge to spend stored heat. At six heat it fires two extra shards.
+
+For Vanguard, choose Hunting Ground to help the Ash Wolf finish enemies. A kill with Hound’s Verdict boosts the next basic attack and the next strike from existing pets. Auto Battler keeps close combat.
 
 Vanguard starts with an Ash Wolf. At rank 1 its base health is 25% of your maximum HP, rounded to the nearest point. Each bite deals 6 damage plus 1 per 3 Strength. A fallen wolf returns after 30 seconds of active play. It costs no skill slot. The Legendary Brood Bell raises each summon spell’s limit by one. Only an equipped Bell lets Vanguard keep two wolves. More Bells do not stack.
 
