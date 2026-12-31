@@ -1,4 +1,4 @@
-# Hollowbound for Windows · 0.11.86
+# Hollowbound for Windows · 0.11.87
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
@@ -7,6 +7,18 @@ Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep t
 A new build triggers a ten-second notice in play. Press **Esc** to read it again. Save and exit when ready, then reload the browser or restart the Windows app. Windows players using manual updates can open **Options → Updates**.
 
 [Game modes and saving](#main-or-auto-battler) · [Controller](#controller) · [Maps and discoveries](#maps-and-discoveries)
+
+## 0.11.87 · Ink and Iron
+
+- Use Epic Mnemonic Ink to open one extra flex skill slot for this run. Each hero can use it once. Training still costs skill points. You can give spare Ink to another hero.
+- Look in seal chests for an early vial. The Dungeon III boss gives each hero a vial alongside their gear if they still need one. Dungeon IV offers a second chance.
+- Bastion reduces incoming damage. Complete it for a shield every fifth room hit. Duskstep speeds up roll recovery. Complete it to strike up to eight enemies when you land a roll in a fight.
+- New Main floors I–IV pay more gold and can drop extra gear. Every seal victory on these floors pays each surviving participant. Wear pieces of a set to improve your chances of finding missing pieces. Look for Epic featured pieces at Dungeon III shops.
+- Update everyone before resuming together. Existing chests keep their contents.
+
+In Main, open your inventory and double-click **Mnemonic Ink**. Open **Skills** to see the extra slot. You can reach nine flex slots plus your dedicated exploration slot. Forgetting a skill frees a slot and keeps the Ink bonus. It still costs you the spent points.
+
+Hover over a set name to check what you have equipped or packed. Wear two different pieces for a pair. Three different Epic or better pieces replace that pair bonus with the full effect. You can complete two sets together. Try a Gilded Satchel, Gloam Eye and Veil of Ash for Duskstep. A matching weapon is optional.
 
 ## 0.11.86 · Beyond the Gate
 
