@@ -1,4 +1,4 @@
-# Hollowbound for Windows · 0.11.89
+# Hollowbound for Windows · 0.11.90
 
 [Download the latest Windows x64 ZIP](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest/download/Hollowbound-Windows-x64.zip) · [Release notes](https://github.com/tilly121212/Hollowbound-downloads-/releases/latest)
 
@@ -7,6 +7,13 @@ Use **Extract All** on the Windows x64 ZIP, then run **Hollowbound.exe**. Keep t
 A new build triggers a ten-second notice in play. Press **Esc** to read it again. Save and exit when ready, then reload the browser or restart the Windows app. Windows players using manual updates can open **Options → Updates**.
 
 [Game modes and saving](#main-or-auto-battler) · [Controller](#controller) · [Maps and discoveries](#maps-and-discoveries)
+
+## 0.11.90 · Rising Pressure
+
+- Matching potions and bandages share one backpack slot. Use, sell, store or drop one dose at a time.
+- Expect more patrols, larger room fights and harder hits. Bosses and their troops have more health across all five dungeons.
+- Early levels take longer. Fewer bonus drops and less early gold. The first boss now awards Rare or Epic gear.
+- Set descriptions explain shields and spell damage against reinforcements.
 
 ## 0.11.89 · Steady Hands
 
